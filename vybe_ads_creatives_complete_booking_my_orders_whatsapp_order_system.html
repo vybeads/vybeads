@@ -1,0 +1,3083 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RATHISH R — VYBE ADS CREATIVES | Film Production & Creative Agency</title>
+  <meta name="description" content="VYBE ADS CREATIVES — Founded by Rathish R (Video Editor, Cinematographer, Colorist, Creative Director) in Mayiladuthurai, Tamil Nadu. 6 Years Experience, 200+ Wedding Events, Documentary & Commercial Film Production." />
+  <meta name="keywords" content="Vybe Ads Creatives, Rathish R, Mayiladuthurai, Wedding Photography, Cinematography, Video Editing, Color Grading, Short Film Production, Instagram Reels, Tamil Nadu" />
+  <meta name="author" content="RATHISH R - VYBE ADS CREATIVES" />
+
+  <!-- Google Fonts: Syne, Plus Jakarta Sans, Noto Sans Tamil, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#080808',
+            charcoal: '#0E0E0E',
+            surface: '#131313',
+            surfaceElevated: '#1A1A1A',
+            cineOrange: '#FF6B00',
+            cineOrangeLight: '#FF8A33',
+            cineWhite: '#FFFFFF',
+            cineSilver: '#B5B5B5',
+          },
+          fontFamily: {
+            display: ['Syne', 'Noto Sans Tamil', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'Noto Sans Tamil', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-obsidian: #080808;
+      --accent-orange: #FF6B00;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      background-color: #080808;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background: #FF6B00;
+      color: #080808;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080808;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #282828;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #FF6B00;
+    }
+
+    /* Subtle Film Grain */
+    .film-grain {
+      position: fixed;
+      inset: -50%;
+      width: 200%;
+      height: 200%;
+      pointer-events: none;
+      z-index: 40;
+      opacity: 0.028;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    .glass-nav {
+      background: rgba(8, 8, 8, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .anamorphic-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 107, 0, 0.25) 20%, rgba(255, 107, 0, 0.85) 50%, rgba(255, 107, 0, 0.25) 80%, transparent 100%);
+    }
+
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Form Inputs */
+    .vybe-input {
+      width: 100%;
+      background-color: #080808;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 0.875rem;
+      padding: 0.8rem 1rem;
+      color: #FFFFFF;
+      font-size: 0.925rem;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .vybe-input:focus {
+      outline: none;
+      border-color: #FF6B00;
+      box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
+    }
+    .vybe-input::placeholder {
+      color: #6b6b6b;
+    }
+
+    /* Cinematic VYBE ADS CREATIVES Logo Animations */
+    @keyframes logoFloat {
+      0%, 100% {
+        transform: translateY(0px) scale(1);
+        box-shadow: 0 0 22px rgba(255, 107, 0, 0.22);
+      }
+      50% {
+        transform: translateY(-4px) scale(1.035);
+        box-shadow: 0 8px 34px rgba(255, 107, 0, 0.48);
+      }
+    }
+
+    @keyframes logoEntrance {
+      0% {
+        opacity: 0;
+        transform: scale(0.84) translateY(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0px);
+      }
+    }
+
+    @keyframes logoSheenSweep {
+      0% {
+        transform: translateX(-140%) skewX(-22deg);
+      }
+      55%, 100% {
+        transform: translateX(240%) skewX(-22deg);
+      }
+    }
+
+    .vybe-logo-animated {
+      position: relative;
+      overflow: hidden;
+      animation: logoFloat 4.2s ease-in-out infinite;
+    }
+
+    .vybe-logo-entrance {
+      position: relative;
+      overflow: hidden;
+      animation: logoEntrance 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards, logoFloat 4s ease-in-out 0.7s infinite;
+    }
+
+    .vybe-logo-animated::after,
+    .vybe-logo-entrance::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+      animation: logoSheenSweep 4.5s ease-in-out infinite;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-white antialiased relative">
+
+  <!-- Minimal Cinematic Intro Loader with Animated VYBE ADS CREATIVES Logo -->
+  <div id="intro-loader" class="fixed inset-0 z-50 bg-obsidian flex flex-col items-center justify-center transition-opacity duration-700">
+    <div class="w-36 h-24 sm:w-44 sm:h-28 rounded-2xl bg-white border-2 border-cineOrange/60 flex items-center justify-center p-3 mb-5 shadow-[0_0_50px_rgba(255,107,0,0.35)] vybe-logo-entrance">
+      <svg class="w-full h-full" viewBox="0 0 320 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VYBE ADS CREATIVES Official Logo">
+        <path d="M22 92H56V98H48L67 142L86 98H77V92H104V98H96L68 158H58L30 98H22V92Z" fill="#FF6600"/>
+        <path d="M74 22C94 22 108 33 118 54L129 78L158 22H184L138 100V158H121V101C121 86 116 72 107 55C98 39 87 30 74 22Z" fill="#0B0B0B"/>
+        <path d="M84 36C98 38 108 48 115 64C122 80 125 97 125 116V158H113V114C113 94 109 76 101 60C95 49 89 41 84 36Z" fill="#0B0B0B"/>
+        <path d="M148 92H192C207 92 216 98 216 109C216 117 210 122 201 124C212 126 219 132 219 141C219 152 209 158 192 158H148V152H156V98H148V92ZM171 121H188C196 121 200 117 200 110C200 103 195 99 187 99H171V121ZM171 151H189C198 151 203 147 203 140C203 132 197 128 188 128H171V151Z" fill="#B5B7BA"/>
+        <path d="M226 92H286V110H279V99H249V121H274V128H249V151H280V139H287V158H226V152H234V98H226V92Z" fill="#B5B7BA"/>
+        <text x="160" y="177" text-anchor="middle" fill="#111111" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" letter-spacing="5.5">ADS CREATIVES</text>
+      </svg>
+    </div>
+    <p class="font-display font-extrabold text-xl tracking-[0.28em] text-white uppercase">VYBE ADS CREATIVES</p>
+    <p class="font-mono text-[11px] tracking-[0.26em] text-cineOrange uppercase mt-1.5">RATHISH R // STUDIO LOADING</p>
+    <div class="w-52 h-[2px] bg-white/10 rounded-full overflow-hidden mt-5">
+      <div id="intro-bar" class="h-full bg-cineOrange w-0 transition-all duration-200"></div>
+    </div>
+  </div>
+
+  <!-- Film Grain Layer -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-nav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <a href="#home" class="flex items-center gap-3 shrink-0 group sfx-click">
+        <div id="nav-logo-container" class="w-16 h-11 sm:w-20 sm:h-12 rounded-xl bg-white border border-cineOrange/60 group-hover:border-cineOrange overflow-hidden flex items-center justify-center p-1 transition-all duration-300 group-hover:scale-105 vybe-logo-animated">
+          <svg class="w-full h-full" viewBox="0 0 320 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VYBE ADS CREATIVES Logo">
+            <path d="M22 92H56V98H48L67 142L86 98H77V92H104V98H96L68 158H58L30 98H22V92Z" fill="#FF6600"/>
+            <path d="M74 22C94 22 108 33 118 54L129 78L158 22H184L138 100V158H121V101C121 86 116 72 107 55C98 39 87 30 74 22Z" fill="#0B0B0B"/>
+            <path d="M84 36C98 38 108 48 115 64C122 80 125 97 125 116V158H113V114C113 94 109 76 101 60C95 49 89 41 84 36Z" fill="#0B0B0B"/>
+            <path d="M148 92H192C207 92 216 98 216 109C216 117 210 122 201 124C212 126 219 132 219 141C219 152 209 158 192 158H148V152H156V98H148V92ZM171 121H188C196 121 200 117 200 110C200 103 195 99 187 99H171V121ZM171 151H189C198 151 203 147 203 140C203 132 197 128 188 128H171V151Z" fill="#B5B7BA"/>
+            <path d="M226 92H286V110H279V99H249V121H274V128H249V151H280V139H287V158H226V152H234V98H226V92Z" fill="#B5B7BA"/>
+            <text x="160" y="177" text-anchor="middle" fill="#111111" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" letter-spacing="5.5">ADS CREATIVES</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-extrabold text-sm sm:text-base tracking-[0.14em] text-white block group-hover:text-cineOrange transition-colors">
+            VYBE ADS <span class="text-cineOrange">CREATIVES</span>
+          </span>
+          <span class="font-mono text-[10px] tracking-[0.22em] text-cineSilver uppercase block">RATHISH R</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Main Navigation" class="hidden xl:flex items-center gap-5 text-[11px] font-semibold tracking-[0.15em] uppercase text-cineSilver">
+        <a href="#home" data-i18n="nav_home" class="hover:text-cineOrange transition-colors py-2 sfx-nav">HOME</a>
+        <a href="#about" data-i18n="nav_about" class="hover:text-cineOrange transition-colors py-2 sfx-nav">ABOUT</a>
+        <a href="#services" data-i18n="nav_services" class="hover:text-cineOrange transition-colors py-2 sfx-nav">SERVICES</a>
+        <a href="#portfolio" data-i18n="nav_portfolio" class="hover:text-cineOrange transition-colors py-2 sfx-nav">PORTFOLIO</a>
+        <a href="#booking" data-i18n="nav_booking" class="hover:text-cineOrange transition-colors py-2 sfx-nav">BOOKING</a>
+        <a href="#my-orders" class="px-3 py-1.5 rounded-full bg-cineOrange/15 border border-cineOrange/40 text-cineOrange hover:bg-cineOrange hover:text-obsidian transition-all py-1.5 sfx-nav flex items-center gap-1.5">
+          <span data-i18n="nav_orders">MY ORDERS</span>
+          <span id="nav-orders-badge" class="hidden px-1.5 py-0.2 rounded-full bg-cineOrange text-obsidian text-[10px] font-bold">0</span>
+        </a>
+        <a href="#careers" data-i18n="nav_careers" class="hover:text-cineOrange transition-colors py-2 sfx-nav">CAREERS</a>
+        <a href="#contact" data-i18n="nav_contact" class="hover:text-cineOrange transition-colors py-2 sfx-nav">CONTACT</a>
+      </nav>
+
+      <!-- Utility Controls: Language Switcher (EN | தமிழ்), Sound Toggle, Admin Button & Mobile Drawer -->
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <!-- Quick Mobile Orders Pill -->
+        <a href="#my-orders" class="xl:hidden px-2.5 py-1.5 rounded-full bg-cineOrange/15 border border-cineOrange/40 text-cineOrange font-mono text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
+          <span>ORDERS</span>
+          <span id="mobile-orders-badge" class="hidden px-1.5 rounded-full bg-cineOrange text-obsidian">0</span>
+        </a>
+
+        <!-- Language Switcher -->
+        <div role="group" aria-label="Language Switcher" class="inline-flex items-center p-1 rounded-full bg-surface border border-white/15 text-[11px] font-mono">
+          <button id="lang-en-btn" class="px-2.5 py-1 rounded-full bg-cineOrange text-obsidian font-bold transition-all">EN</button>
+          <button id="lang-ta-btn" class="px-2.5 py-1 rounded-full text-cineSilver hover:text-white transition-all">தமிழ்</button>
+        </div>
+
+        <!-- Sound Effects Toggle (Default OFF) -->
+        <button id="sfx-toggle-btn" aria-label="Toggle Sound Effects" title="Interactive UI Sound Effects" class="px-3 py-1.5 rounded-full bg-surface border border-white/15 hover:border-cineOrange text-[11px] font-mono text-cineSilver flex items-center gap-1.5 transition-colors">
+          <span id="sfx-dot" class="w-2 h-2 rounded-full bg-zinc-600"></span>
+          <span id="sfx-label" class="hidden sm:inline">SFX: OFF</span>
+          <svg class="w-3.5 h-3.5 sm:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+        </button>
+
+        <!-- Admin Panel Trigger -->
+        <button id="open-admin-btn" aria-label="Open Admin Dashboard" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-cineOrange hover:text-obsidian border border-white/15 text-[11px] font-mono uppercase tracking-wider text-white flex items-center gap-1.5 transition-all sfx-click relative">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+          <span class="hidden md:inline" data-i18n="nav_admin">ADMIN</span>
+          <span id="admin-new-badge" class="hidden px-2 py-0.5 rounded-full bg-cineOrange text-obsidian text-[10px] font-extrabold tracking-tight">0 NEW</span>
+          <span id="admin-pending-dot" class="hidden w-2 h-2 rounded-full bg-cineOrange animate-ping"></span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" aria-label="Open Mobile Menu" class="xl:hidden p-2 rounded-xl bg-surface border border-white/15 text-white hover:border-cineOrange">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden xl:hidden bg-charcoal border-b border-white/10 px-6 py-5 space-y-2.5">
+      <a href="#home" data-i18n="nav_home" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">HOME</a>
+      <a href="#about" data-i18n="nav_about" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">ABOUT</a>
+      <a href="#services" data-i18n="nav_services" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">SERVICES</a>
+      <a href="#portfolio" data-i18n="nav_portfolio" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">PORTFOLIO</a>
+      <a href="#showreel" data-i18n="nav_showreel" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">SHOWREEL</a>
+      <a href="#booking" data-i18n="nav_booking" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">BOOKING</a>
+      <a href="#my-orders" data-i18n="nav_orders" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-cineOrange font-bold">MY ORDERS &amp; STATUS</a>
+      <a href="#careers" data-i18n="nav_careers" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">CAREERS</a>
+      <a href="#contact" data-i18n="nav_contact" class="mobile-link block py-2 text-xs font-mono uppercase tracking-widest text-white hover:text-cineOrange">CONTACT</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-screen flex items-center pt-28 pb-20 overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute top-1/4 -left-24 w-[480px] h-[480px] rounded-full bg-cineOrange/15 blur-[150px]"></div>
+        <div class="absolute bottom-10 right-0 w-[420px] h-[420px] rounded-full bg-cineOrange/10 blur-[140px]"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.025)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.025)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_80%)]"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left Column: Identity, Tagline & CTAs -->
+          <div class="lg:col-span-7 text-left">
+            <div class="inline-flex flex-wrap items-center gap-3 px-4 py-2 rounded-full bg-surface border border-white/10 mb-6">
+              <span class="w-2 h-2 rounded-full bg-cineOrange animate-pulse"></span>
+              <span class="font-mono text-xs tracking-[0.2em] uppercase text-cineOrange font-semibold">VYBE ADS CREATIVES</span>
+              <span class="text-white/20">|</span>
+              <span data-i18n="hero_tagline" class="font-mono text-[11px] tracking-[0.16em] uppercase text-cineSilver">WE CREATE. WE CAPTURE. WE INSPIRE.</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-5xl sm:text-7xl lg:text-[5.25rem] tracking-tight leading-[0.95] text-white uppercase mb-4">
+              RATHISH <span class="text-cineOrange">R</span>
+            </h1>
+
+            <p data-i18n="hero_subtitle" class="font-mono text-xs sm:text-sm md:text-base uppercase tracking-[0.22em] text-cineOrange font-semibold mb-4">
+              VIDEO EDITOR &nbsp;|&nbsp; CINEMATOGRAPHER &nbsp;|&nbsp; COLORIST
+            </p>
+
+            <p data-i18n="hero_desc" class="text-lg sm:text-2xl text-cineSilver font-light leading-relaxed max-w-2xl mb-8">
+              Turning Creative Ideas Into Cinematic Experiences.
+            </p>
+
+            <!-- Primary CTA Buttons -->
+            <div class="flex flex-wrap items-stretch sm:items-center gap-3.5 mb-12">
+              <a href="#booking" class="px-7 py-4 rounded-full bg-cineOrange hover:bg-cineOrangeLight text-obsidian font-bold text-xs sm:text-sm uppercase tracking-[0.18em] text-center shadow-[0_0_32px_rgba(255,107,0,0.35)] hover:scale-[1.02] transition-all sfx-click" data-i18n="btn_book_service">
+                BOOK A SERVICE
+              </a>
+              <a href="#my-orders" class="px-7 py-4 rounded-full bg-surface hover:bg-surfaceElevated border border-cineOrange/50 text-cineOrange hover:text-white font-bold text-xs sm:text-sm uppercase tracking-[0.18em] text-center hover:scale-[1.02] transition-all sfx-click" data-i18n="btn_my_orders">
+                MY ORDERS &amp; STATUS
+              </a>
+              <a href="#portfolio" class="px-7 py-4 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-xs sm:text-sm uppercase tracking-[0.18em] text-center transition-all sfx-click" data-i18n="btn_explore">
+                EXPLORE WORK
+              </a>
+            </div>
+
+            <!-- Verified Company Experience Metrics -->
+            <div class="grid grid-cols-3 gap-4 pt-8 border-t border-white/10 max-w-xl">
+              <div>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl text-white block">6 <span class="text-cineOrange text-lg">YRS</span></span>
+                <span data-i18n="metric_exp" class="font-mono text-[10px] sm:text-xs uppercase tracking-wider text-cineSilver">Since April 2021</span>
+              </div>
+              <div>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl text-white block">200<span class="text-cineOrange">+</span></span>
+                <span data-i18n="metric_weddings" class="font-mono text-[10px] sm:text-xs uppercase tracking-wider text-cineSilver">Wedding Events</span>
+              </div>
+              <div>
+                <span class="font-display font-extrabold text-2xl sm:text-4xl text-white block">02</span>
+                <span data-i18n="metric_docs" class="font-mono text-[10px] sm:text-xs uppercase tracking-wider text-cineSilver">Documentary Films</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Founder Portrait Card & Animated Agency Emblem -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-3xl bg-surface border border-white/15 p-4 shadow-[0_30px_90px_rgba(0,0,0,0.85)]">
+              <div class="flex items-center justify-between px-2 pb-3 mb-3 border-b border-white/10 font-mono text-[11px]">
+                <span class="text-cineOrange flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-cineOrange animate-pulse"></span>
+                  FOUNDER &amp; CREATIVE DIRECTOR
+                </span>
+                <span class="text-cineSilver">EST. APRIL 2021</span>
+              </div>
+
+              <div id="hero-portrait-frame" class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-obsidian border border-white/10 flex flex-col items-center justify-center">
+                <div class="text-center p-6 sm:p-8 flex flex-col items-center">
+                  <div id="hero-showcase-logo" class="w-56 sm:w-64 h-36 sm:h-40 mb-6 rounded-2xl bg-white border-2 border-cineOrange/60 p-4 flex items-center justify-center vybe-logo-animated">
+                    <svg class="w-full h-full" viewBox="0 0 320 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VYBE ADS CREATIVES Official Logo">
+                      <path d="M22 92H56V98H48L67 142L86 98H77V92H104V98H96L68 158H58L30 98H22V92Z" fill="#FF6600"/>
+                      <path d="M74 22C94 22 108 33 118 54L129 78L158 22H184L138 100V158H121V101C121 86 116 72 107 55C98 39 87 30 74 22Z" fill="#0B0B0B"/>
+                      <path d="M84 36C98 38 108 48 115 64C122 80 125 97 125 116V158H113V114C113 94 109 76 101 60C95 49 89 41 84 36Z" fill="#0B0B0B"/>
+                      <path d="M148 92H192C207 92 216 98 216 109C216 117 210 122 201 124C212 126 219 132 219 141C219 152 209 158 192 158H148V152H156V98H148V92ZM171 121H188C196 121 200 117 200 110C200 103 195 99 187 99H171V121ZM171 151H189C198 151 203 147 203 140C203 132 197 128 188 128H171V151Z" fill="#B5B7BA"/>
+                      <path d="M226 92H286V110H279V99H249V121H274V128H249V151H280V139H287V158H226V152H234V98H226V92Z" fill="#B5B7BA"/>
+                      <text x="160" y="177" text-anchor="middle" fill="#111111" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" letter-spacing="5.5">ADS CREATIVES</text>
+                    </svg>
+                  </div>
+                  <p class="font-display font-bold text-xl text-white tracking-wide">RATHISH R</p>
+                  <p class="font-mono text-xs text-cineOrange uppercase tracking-widest mt-1">VYBE ADS CREATIVES</p>
+                  <p class="text-xs text-cineSilver mt-3 max-w-xs mx-auto leading-relaxed">
+                    Mayiladuthurai, Tamil Nadu, India<br/>
+                    <span class="text-[11px] text-white/50">(Admin can upload original portrait in Admin Panel → Brand Assets)</span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="mt-4 px-3 py-3 rounded-2xl bg-obsidian border border-white/10 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div id="hero-badge-logo" class="w-14 h-10 rounded-xl bg-white border border-cineOrange/60 p-1 flex items-center justify-center shrink-0 vybe-logo-animated">
+                    <svg class="w-full h-full" viewBox="0 0 320 190" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="VYBE ADS CREATIVES Stamp">
+                      <path d="M22 92H56V98H48L67 142L86 98H77V92H104V98H96L68 158H58L30 98H22V92Z" fill="#FF6600"/>
+                      <path d="M74 22C94 22 108 33 118 54L129 78L158 22H184L138 100V158H121V101C121 86 116 72 107 55C98 39 87 30 74 22Z" fill="#0B0B0B"/>
+                      <path d="M84 36C98 38 108 48 115 64C122 80 125 97 125 116V158H113V114C113 94 109 76 101 60C95 49 89 41 84 36Z" fill="#0B0B0B"/>
+                      <path d="M148 92H192C207 92 216 98 216 109C216 117 210 122 201 124C212 126 219 132 219 141C219 152 209 158 192 158H148V152H156V98H148V92ZM171 121H188C196 121 200 117 200 110C200 103 195 99 187 99H171V121ZM171 151H189C198 151 203 147 203 140C203 132 197 128 188 128H171V151Z" fill="#B5B7BA"/>
+                      <path d="M226 92H286V110H279V99H249V121H274V128H249V151H280V139H287V158H226V152H234V98H226V92Z" fill="#B5B7BA"/>
+                      <text x="160" y="177" text-anchor="middle" fill="#111111" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="11.5" letter-spacing="5.5">ADS CREATIVES</text>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-display font-bold text-xs text-white tracking-wider">VYBE ADS CREATIVES</p>
+                    <p class="font-mono text-[10px] text-cineSilver">Mayiladuthurai, TN</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full bg-cineOrange/15 border border-cineOrange/30 font-mono text-[10px] text-cineOrange">
+                  STUDIO VERIFIED
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="anamorphic-divider max-w-6xl mx-auto"></div>
+
+    <!-- ==================== 2. ABOUT US SECTION ==================== -->
+    <section id="about" class="py-24 sm:py-32 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 reveal-up">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-cineOrange/10 border border-cineOrange/30 font-mono text-xs text-cineOrange uppercase tracking-widest mb-5">
+              <span data-i18n="about_badge">6 YEARS OF CREATIVE EXPERIENCE • SINCE APRIL 2021</span>
+            </div>
+
+            <h2 data-i18n="about_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase tracking-tight mb-6">
+              ABOUT US
+            </h2>
+
+            <p data-i18n="about_desc" class="text-lg sm:text-xl text-cineSilver leading-relaxed mb-8">
+              I am Rathish R, Founder and Creative Director of VYBE ADS CREATIVES. I specialize in filmmaking, cinematography, video editing, color grading, wedding events, commercial production and social media content.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+              <div class="p-5 rounded-2xl bg-surface border border-white/10">
+                <span class="font-mono text-[11px] uppercase tracking-widest text-cineOrange block mb-1">VERIFIED SOCIAL MEDIA CLIENT</span>
+                <p class="font-display font-bold text-white text-base">MASS MOBILES — MAYILADUTHURAI</p>
+                <p class="text-xs text-cineSilver mt-1">Social Media Handling, Reels &amp; Commercial Production</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-surface border border-white/10">
+                <span class="font-mono text-[11px] uppercase tracking-widest text-cineOrange block mb-1">PRODUCTION MILESTONES</span>
+                <p class="font-display font-bold text-white text-base">200+ Weddings &amp; 02 Documentaries</p>
+                <p class="text-xs text-cineSilver mt-1">Delivering theatrical storytelling across Tamil Nadu</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-4 py-2 rounded-full bg-surfaceElevated border border-white/10 font-mono text-xs text-white">Video Editor</span>
+              <span class="px-4 py-2 rounded-full bg-surfaceElevated border border-white/10 font-mono text-xs text-white">Cinematographer</span>
+              <span class="px-4 py-2 rounded-full bg-surfaceElevated border border-white/10 font-mono text-xs text-white">Colorist</span>
+              <span class="px-4 py-2 rounded-full bg-surfaceElevated border border-white/10 font-mono text-xs text-cineOrange">Creative Director</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 reveal-up">
+            <div class="p-8 rounded-3xl bg-gradient-to-br from-surface to-charcoal border border-white/10 relative overflow-hidden">
+              <div class="absolute -top-12 -right-12 w-40 h-40 rounded-full bg-cineOrange/15 blur-2xl"></div>
+              <p class="font-mono text-xs text-cineOrange tracking-[0.24em] uppercase mb-3">STUDIO PHILOSOPHY</p>
+              <blockquote class="font-display font-extrabold text-2xl sm:text-3xl text-white leading-snug mb-6">
+                “WE CREATE. WE CAPTURE. WE INSPIRE.”
+              </blockquote>
+              <ul class="space-y-3.5 text-sm text-cineSilver border-t border-white/10 pt-6">
+                <li class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-cineOrange"></span>
+                  <span>Cinema-grade lighting, framing &amp; color science</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-cineOrange"></span>
+                  <span>Dedicated post-production &amp; rhythmic sound design</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-2 h-2 rounded-full bg-cineOrange"></span>
+                  <span>Tailored packages for weddings, brands &amp; filmmakers</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SERVICES & REELS SPOTLIGHT SECTION ==================== -->
+    <section id="services" class="py-24 sm:py-32 bg-charcoal border-y border-white/[0.07]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-14 reveal-up">
+          <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">PRODUCTION &amp; POST-PRODUCTION SUITE</span>
+          <h2 data-i18n="services_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase mb-4">
+            OUR CREATIVE SERVICES
+          </h2>
+          <p data-i18n="services_sub" class="text-cineSilver text-base sm:text-lg">
+            Select any service below to open its tailored booking form with dedicated project requirements.
+          </p>
+        </div>
+
+        <!-- Dedicated Instagram Reels Spotlight Banner -->
+        <div class="mb-14 p-7 sm:p-10 rounded-3xl bg-gradient-to-r from-[#191008] via-surface to-[#141414] border border-cineOrange/40 shadow-[0_20px_60px_rgba(255,107,0,0.12)] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 reveal-up">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cineOrange/20 text-cineOrange font-mono text-[11px] uppercase tracking-widest mb-3">
+              <span>INSTAGRAM &amp; BRAND GROWTH</span>
+            </div>
+            <h3 data-i18n="reels_banner_heading" class="font-display font-extrabold text-2xl sm:text-4xl text-white uppercase mb-3">
+              NEED PROFESSIONAL INSTAGRAM REELS?
+            </h3>
+            <p data-i18n="reels_banner_desc" class="text-cineSilver text-sm sm:text-base leading-relaxed mb-4">
+              We create professional and creative reels for businesses, brands and personal social media pages.
+            </p>
+            <div class="flex flex-wrap gap-2 text-[11px] font-mono text-white/80">
+              <span class="px-3 py-1 rounded-full bg-black/50 border border-white/10">Business Promotional Reels</span>
+              <span class="px-3 py-1 rounded-full bg-black/50 border border-white/10">Product Reels</span>
+              <span class="px-3 py-1 rounded-full bg-black/50 border border-white/10">Event Highlight Reels</span>
+              <span class="px-3 py-1 rounded-full bg-black/50 border border-white/10">Personal Branding</span>
+              <span class="px-3 py-1 rounded-full bg-black/50 border border-white/10">Editing Only</span>
+            </div>
+          </div>
+
+          <button
+            onclick="openServiceBooking('Instagram Reels Creation')"
+            class="w-full lg:w-auto shrink-0 px-8 py-4 rounded-full bg-cineOrange hover:bg-cineOrangeLight text-obsidian font-extrabold text-xs sm:text-sm uppercase tracking-[0.18em] shadow-[0_0_30px_rgba(255,107,0,0.4)] hover:scale-[1.03] transition-all sfx-click"
+            data-i18n="btn_book_reels"
+          >
+            BOOK YOUR REELS VIDEO
+          </button>
+        </div>
+
+        <!-- Dynamic Services Grid -->
+        <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PORTFOLIO SECTION ==================== -->
+    <section id="portfolio" class="py-24 sm:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal-up">
+          <div>
+            <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">VERIFIED STUDIO ARCHIVE</span>
+            <h2 data-i18n="portfolio_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase">
+              OUR CREATIVE WORK
+            </h2>
+          </div>
+
+          <div id="portfolio-filters" class="flex flex-wrap gap-2">
+            <button data-cat="ALL" class="port-filter-btn px-3.5 py-2 rounded-full bg-cineOrange text-obsidian font-mono text-[11px] font-bold uppercase tracking-wider">All</button>
+            <button data-cat="Documentary Films" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Documentary Films</button>
+            <button data-cat="Short Films" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Short Films</button>
+            <button data-cat="Wedding Films" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Wedding Films</button>
+            <button data-cat="Commercial Shoots" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Commercial Shoots</button>
+            <button data-cat="Company Shoots" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Company Shoots</button>
+            <button data-cat="Promotional Videos" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Promotional Videos</button>
+            <button data-cat="Instagram Reels" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Instagram Reels</button>
+            <button data-cat="Social Media Projects" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Social Media Projects</button>
+            <button data-cat="Cinematography" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Cinematography</button>
+            <button data-cat="Color Grading" class="port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider">Color Grading</button>
+          </div>
+        </div>
+
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SHOWREEL SECTION ==================== -->
+    <section id="showreel" class="py-24 sm:py-32 bg-charcoal border-y border-white/[0.07]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal-up">
+          <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">CINEMATIC REEL</span>
+          <h2 data-i18n="showreel_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase mb-3">
+            OUR SHOWREEL
+          </h2>
+          <p data-i18n="showreel_desc" class="text-cineSilver text-base">
+            A collection of our best creative and cinematic work.
+          </p>
+        </div>
+
+        <div id="showreel-stage" class="rounded-3xl overflow-hidden bg-obsidian border border-white/15 shadow-2xl"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. ONLINE BOOKING SECTION (FULL DETAILS TO WHATSAPP + ORDER LOG) ==================== -->
+    <section id="booking" class="py-24 sm:py-32 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Left Column: Booking Instructions & Direct WhatsApp -->
+          <div class="lg:col-span-5 space-y-8 reveal-up">
+            <div>
+              <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">DIRECT STUDIO RESERVATION</span>
+              <h2 data-i18n="booking_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase leading-tight mb-4">
+                BOOK YOUR SERVICE WITH VYBE ADS
+              </h2>
+              <p class="text-cineSilver text-sm sm:text-base leading-relaxed">
+                Fill out your booking form on the right. Every single detail you enter is saved to your <a href="#my-orders" class="text-cineOrange underline font-semibold">My Orders</a> dashboard and automatically formatted into a complete WhatsApp booking message for <strong class="text-white">Rathish R</strong>.
+              </p>
+            </div>
+
+            <!-- How Order Acceptance Works -->
+            <div class="p-6 sm:p-7 rounded-3xl bg-surface border border-white/15 space-y-4">
+              <h3 class="font-display font-bold text-base text-white uppercase tracking-wider flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-cineOrange"></span>
+                HOW YOUR ORDER WORKS
+              </h3>
+              <ol class="space-y-3 text-xs sm:text-sm text-cineSilver">
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-cineOrange font-bold">01.</span>
+                  <span>Submit your booking form with all event/project details.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-cineOrange font-bold">02.</span>
+                  <span>Your full booking summary opens on <strong class="text-emerald-400">WhatsApp (+91 6369318538)</strong> and saves in <strong class="text-white">My Orders</strong>.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="font-mono text-cineOrange font-bold">03.</span>
+                  <span>Once Rathish R accepts your order in the studio panel, your order status updates to <strong class="text-emerald-400">ORDER ACCEPTED</strong>.</span>
+                </li>
+              </ol>
+            </div>
+
+            <!-- Direct WhatsApp Quick Enquiry -->
+            <div class="p-6 rounded-3xl bg-[#0B1911] border border-emerald-500/30 flex items-center justify-between gap-4">
+              <div>
+                <p class="font-display font-bold text-white text-base">Prefer WhatsApp Discussion?</p>
+                <p class="text-xs text-emerald-300/80 mt-0.5">+91 6369318538 • Direct Studio Line</p>
+              </div>
+              <a
+                href="https://wa.me/916369318538?text=Hello%20Rathish%20R%20(VYBE%20ADS%20CREATIVES),%20I%20would%20like%20to%20enquire%20about%20a%20booking."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-5 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian font-bold text-xs uppercase tracking-wider shrink-0 transition-colors sfx-click"
+              >
+                WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Dynamic Service-Specific Booking Form -->
+          <div class="lg:col-span-7 reveal-up">
+            <div class="p-6 sm:p-9 rounded-3xl bg-surface border border-white/15 shadow-2xl">
+              <!-- Service Selector Header -->
+              <div class="mb-6 pb-6 border-b border-white/10">
+                <label for="booking-service-select" class="block font-mono text-xs uppercase tracking-widest text-cineOrange mb-2">
+                  STEP 1 // SELECT SERVICE CATEGORY *
+                </label>
+                <select id="booking-service-select" class="vybe-input font-medium">
+                  <option value="Wedding Photography & Videography">Wedding Photography &amp; Videography</option>
+                  <option value="Engagement">Engagement</option>
+                  <option value="Reception">Reception</option>
+                  <option value="Birthday Events">Birthday Events</option>
+                  <option value="Corporate Events">Corporate Events</option>
+                  <option value="Event Photography & Videography">Event Photography &amp; Videography</option>
+                  <option value="Short Film Production">Short Film Production</option>
+                  <option value="Documentary Film Production">Documentary Film Production</option>
+                  <option value="Company Shoot">Company Shoot</option>
+                  <option value="Corporate Promotional Shoot">Corporate Promotional Shoot</option>
+                  <option value="Social Media Handling">Social Media Handling</option>
+                  <option value="Instagram Reels Creation">Instagram Reels Creation</option>
+                  <option value="Business Promotional Videos">Business Promotional Videos</option>
+                  <option value="Product Shoot">Product Shoot</option>
+                  <option value="Commercial Shoot">Commercial Shoot</option>
+                  <option value="Video Editing">Video Editing</option>
+                  <option value="Cinematography">Cinematography</option>
+                  <option value="Color Grading">Color Grading</option>
+                  <option value="Other Services">Other Services</option>
+                </select>
+              </div>
+
+              <!-- Dynamic Form Container -->
+              <form id="dynamic-booking-form" class="space-y-5">
+                <div id="dynamic-fields-container" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+
+                <div class="pt-2">
+                  <button
+                    type="submit"
+                    id="submit-booking-btn"
+                    class="w-full py-4 rounded-full bg-cineOrange hover:bg-cineOrangeLight text-obsidian font-extrabold text-xs sm:text-sm uppercase tracking-[0.2em] shadow-[0_0_30px_rgba(255,107,0,0.3)] transition-all sfx-click"
+                    data-i18n="btn_submit_booking"
+                  >
+                    SUBMIT BOOKING &amp; SEND TO WHATSAPP
+                  </button>
+                </div>
+              </form>
+
+              <!-- Full Submission Receipt with Complete Details & Direct WhatsApp Trigger -->
+              <div id="booking-receipt" class="hidden mt-6 p-6 rounded-2xl bg-obsidian border border-cineOrange/60 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="font-mono text-xs uppercase tracking-widest text-cineOrange font-bold">BOOKING ORDER CONFIRMED &amp; LOGGED</span>
+                  <span class="px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-300 font-mono text-xs font-bold">
+                    STATUS: PENDING APPROVAL
+                  </span>
+                </div>
+                <p class="text-sm text-cineSilver leading-relaxed">
+                  Your booking Reference ID is <strong id="receipt-ref-id" class="text-white font-mono"></strong>. All your filled details are shown below and ready in <strong class="text-white">My Orders</strong>.
+                </p>
+
+                <!-- Preview of the Exact Full Details Sent -->
+                <div id="receipt-full-summary" class="p-4 rounded-xl bg-surface border border-white/10 text-xs text-cineSilver space-y-1.5 font-mono"></div>
+
+                <div class="flex flex-wrap gap-3 pt-2">
+                  <a
+                    id="receipt-whatsapp-link"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-5 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian font-extrabold text-xs uppercase tracking-wider transition-colors flex items-center gap-2"
+                  >
+                    <span>Send Full Details on WhatsApp</span>
+                  </a>
+                  <a
+                    href="#my-orders"
+                    class="px-5 py-3 rounded-full bg-cineOrange text-obsidian font-bold text-xs uppercase tracking-wider transition-colors"
+                  >
+                    View in My Orders
+                  </a>
+                  <button
+                    type="button"
+                    onclick="resetBookingReceipt()"
+                    class="px-4 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white font-mono text-xs uppercase tracking-wider transition-colors"
+                  >
+                    New Booking
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. CUSTOMER "MY ORDERS & LIVE STATUS" SECTION ==================== -->
+    <section id="my-orders" class="py-24 sm:py-32 bg-charcoal border-y border-white/[0.08] relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-up">
+          <div>
+            <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">CLIENT ORDER PORTAL</span>
+            <h2 data-i18n="my_orders_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase mb-2">
+              MY ORDERS &amp; APPROVAL STATUS
+            </h2>
+            <p class="text-cineSilver text-sm sm:text-base max-w-2xl">
+              View your booked services, check all submitted details, and see live approval updates from <strong class="text-white">Rathish R</strong>. When your order is accepted, a green <span class="text-emerald-400 font-semibold">ORDER ACCEPTED</span> confirmation badge appears here.
+            </p>
+          </div>
+
+          <!-- Lookup by Phone or Booking ID -->
+          <form id="status-tracker-form" class="flex flex-col sm:flex-row gap-2.5 w-full lg:w-auto">
+            <input
+              id="tracker-query"
+              type="text"
+              placeholder="Search Phone or VYBE-2026-XXXX"
+              class="vybe-input sm:w-72 text-sm"
+            />
+            <button type="submit" class="px-6 py-3 rounded-xl bg-cineOrange hover:bg-cineOrangeLight text-obsidian font-bold text-xs uppercase tracking-wider shrink-0 transition-colors sfx-click" data-i18n="btn_track">
+              FIND ORDER
+            </button>
+            <button type="button" id="clear-tracker-btn" class="hidden px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-mono text-xs uppercase">
+              Show All Mine
+            </button>
+          </form>
+        </div>
+
+        <!-- Customer Orders Grid -->
+        <div id="customer-orders-container" class="space-y-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CAREERS SECTION (ADMIN CONTROLLED ON/OFF) ==================== -->
+    <section id="careers" class="py-24 sm:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 reveal-up">
+          <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">VYBE ADS CREATIVES TALENT</span>
+          <h2 data-i18n="careers_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase mb-3">
+            JOIN OUR CREATIVE TEAM
+          </h2>
+          <p data-i18n="careers_desc" class="text-cineSilver text-base sm:text-lg">
+            Be part of the VYBE ADS CREATIVES team.
+          </p>
+        </div>
+
+        <div id="careers-content-area"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CONTACT & GOOGLE MAPS SECTION ==================== -->
+    <section id="contact" class="py-24 sm:py-32 bg-charcoal border-t border-white/[0.07] relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Left Contact Details & Map -->
+          <div class="lg:col-span-5 space-y-6 reveal-up">
+            <div>
+              <span class="font-mono text-xs text-cineOrange uppercase tracking-[0.24em] block mb-3">GET IN TOUCH</span>
+              <h2 data-i18n="contact_heading" class="font-display font-extrabold text-3xl sm:text-5xl text-white uppercase leading-tight mb-4">
+                LET'S CREATE SOMETHING AMAZING
+              </h2>
+              <p class="text-cineSilver text-sm sm:text-base">
+                VYBE ADS CREATIVES — Led by <strong class="text-white">RATHISH R</strong>. Reach out directly via phone, WhatsApp, email, or visit us in Mayiladuthurai.
+              </p>
+            </div>
+
+            <div class="space-y-3.5">
+              <a href="tel:+916369318538" class="p-4 rounded-2xl bg-surface border border-white/10 hover:border-cineOrange flex items-center justify-between transition-colors sfx-click">
+                <div>
+                  <span class="font-mono text-[10px] uppercase tracking-widest text-cineSilver block">DIRECT PHONE CALL</span>
+                  <span class="font-display font-bold text-white text-base">+91 6369318538</span>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-cineOrange/15 text-cineOrange font-mono text-xs">CALL</span>
+              </a>
+
+              <a href="https://wa.me/916369318538" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-surface border border-white/10 hover:border-emerald-500 flex items-center justify-between transition-colors sfx-click">
+                <div>
+                  <span class="font-mono text-[10px] uppercase tracking-widest text-cineSilver block">WHATSAPP ENQUIRY</span>
+                  <span class="font-display font-bold text-white text-base">+91 6369318538</span>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-xs">CHAT</span>
+              </a>
+
+              <a href="mailto:rathishrphotography2810@gmail.com" class="p-4 rounded-2xl bg-surface border border-white/10 hover:border-cineOrange flex items-center justify-between gap-3 transition-colors sfx-click">
+                <div class="overflow-hidden">
+                  <span class="font-mono text-[10px] uppercase tracking-widest text-cineSilver block">STUDIO EMAIL</span>
+                  <span class="font-medium text-white text-sm truncate block">rathishrphotography2810@gmail.com</span>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-white/10 text-white font-mono text-xs shrink-0">EMAIL</span>
+              </a>
+
+              <div class="p-4 rounded-2xl bg-surface border border-white/10">
+                <span class="font-mono text-[10px] uppercase tracking-widest text-cineSilver block">LOCATION</span>
+                <span class="font-display font-bold text-white text-sm">Mayiladuthurai, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <!-- Google Maps Embed: Mayiladuthurai, Tamil Nadu -->
+            <div class="rounded-2xl overflow-hidden border border-white/15 h-56 bg-surface">
+              <iframe
+                title="VYBE ADS CREATIVES - Mayiladuthurai Location"
+                src="https://www.google.com/maps?q=Mayiladuthurai,Tamil+Nadu,India&output=embed"
+                width="100%"
+                height="100%"
+                style="border:0; filter: invert(90%) hue-rotate(180deg) contrast(95%);"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Right General Contact Form -->
+          <div class="lg:col-span-7 reveal-up">
+            <form id="general-contact-form" class="p-7 sm:p-10 rounded-3xl bg-surface border border-white/15 shadow-2xl space-y-5">
+              <h3 class="font-display font-bold text-2xl text-white uppercase">Send a Direct Message</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="block font-mono text-xs uppercase tracking-wider text-cineSilver mb-2">Your Name *</label>
+                  <input type="text" name="contactName" required placeholder="Enter your full name" class="vybe-input" />
+                </div>
+                <div>
+                  <label class="block font-mono text-xs uppercase tracking-wider text-cineSilver mb-2">Phone Number *</label>
+                  <input type="tel" name="contactPhone" required placeholder="+91 XXXXX XXXXX" class="vybe-input" />
+                </div>
+              </div>
+              <div>
+                <label class="block font-mono text-xs uppercase tracking-wider text-cineSilver mb-2">Email Address *</label>
+                <input type="email" name="contactEmail" required placeholder="you@example.com" class="vybe-input" />
+              </div>
+              <div>
+                <label class="block font-mono text-xs uppercase tracking-wider text-cineSilver mb-2">Subject</label>
+                <input type="text" name="contactSubject" placeholder="Collaboration / General Inquiry" class="vybe-input" />
+              </div>
+              <div>
+                <label class="block font-mono text-xs uppercase tracking-wider text-cineSilver mb-2">Message *</label>
+                <textarea name="contactMessage" rows="5" required placeholder="Write your message for Rathish R & VYBE ADS CREATIVES..." class="vybe-input resize-none"></textarea>
+              </div>
+              <button type="submit" class="w-full py-4 rounded-full bg-cineOrange hover:bg-cineOrangeLight text-obsidian font-extrabold text-xs sm:text-sm uppercase tracking-[0.2em] transition-all sfx-click">
+                SEND MESSAGE
+              </button>
+              <div id="contact-success-banner" class="hidden p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm">
+                Message delivered to VYBE ADS CREATIVES! We will contact you shortly.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Quick Action Button -->
+  <a
+    href="https://wa.me/916369318538?text=Hello%20VYBE%20ADS%20CREATIVES%20(Rathish%20R),%20I%20visited%20your%20website%20and%20would%20like%20to%20connect."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    class="fixed bottom-6 right-6 z-30 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian flex items-center justify-center shadow-[0_8px_30px_rgba(16,185,129,0.45)] hover:scale-110 transition-transform sfx-click"
+  >
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2c-.151.512.326.988.838.838l3.033-.893A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+  </a>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-obsidian border-t border-white/10 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <p class="font-display font-extrabold text-base tracking-[0.16em] text-white">
+          VYBE ADS <span class="text-cineOrange">CREATIVES</span>
+        </p>
+        <p class="font-mono text-xs text-cineSilver mt-1">
+          Founder: RATHISH R • Mayiladuthurai, Tamil Nadu, India • +91 6369318538
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-xs font-mono text-cineSilver">
+        <a href="#my-orders" class="hover:text-cineOrange transition-colors">My Orders</a>
+        <span>•</span>
+        <button onclick="openPrivacyModal()" class="hover:text-cineOrange transition-colors">Privacy Policy</button>
+        <span>•</span>
+        <button onclick="document.getElementById('open-admin-btn').click()" class="hover:text-cineOrange transition-colors">Admin Login</button>
+        <span>•</span>
+        <span>© <span id="year-span">2026</span> VYBE ADS CREATIVES</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FULLSCREEN MEDIA LIGHTBOX MODAL ==================== -->
+  <div id="media-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/95 backdrop-blur-xl">
+    <div class="relative w-full max-w-4xl rounded-3xl bg-surface border border-white/15 overflow-hidden shadow-2xl">
+      <div class="px-6 py-4 bg-obsidian border-b border-white/10 flex items-center justify-between">
+        <div>
+          <span id="lb-category" class="font-mono text-xs text-cineOrange uppercase tracking-widest"></span>
+          <h3 id="lb-title" class="font-display font-bold text-lg text-white"></h3>
+        </div>
+        <button onclick="closeLightbox()" class="p-2 rounded-xl bg-white/10 hover:bg-cineOrange hover:text-obsidian text-white">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="lb-stage" class="aspect-video bg-black flex items-center justify-center"></div>
+      <div class="p-6">
+        <p id="lb-desc" class="text-sm text-cineSilver leading-relaxed"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PRIVACY POLICY MODAL ==================== -->
+  <div id="privacy-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-obsidian/90 backdrop-blur-xl">
+    <div class="w-full max-w-2xl rounded-3xl bg-surface border border-white/15 p-7 sm:p-8 shadow-2xl">
+      <div class="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
+        <h3 class="font-display font-bold text-xl text-white uppercase">Privacy Policy — VYBE ADS CREATIVES</h3>
+        <button onclick="closePrivacyModal()" class="p-2 rounded-xl bg-white/10 text-white hover:bg-cineOrange hover:text-obsidian">✕</button>
+      </div>
+      <div class="space-y-3 text-sm text-cineSilver leading-relaxed max-h-[60vh] overflow-y-auto pr-2">
+        <p><strong class="text-white">1. Data Collection:</strong> VYBE ADS CREATIVES collects customer names, phone numbers, email addresses, event dates, and project details solely to process service bookings, career applications, and client enquiries.</p>
+        <p><strong class="text-white">2. Secure Storage:</strong> All booking and application submissions are stored securely in our cloud database and are accessible only to authorized studio administrators.</p>
+        <p><strong class="text-white">3. No Third-Party Selling:</strong> We never sell, rent, or distribute your personal or event details to third parties.</p>
+        <p><strong class="text-white">4. Contact:</strong> For data updates or deletion requests, email <span class="text-cineOrange">rathishrphotography2810@gmail.com</span> or call +91 6369318538.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SECURE ADMIN DASHBOARD MODAL ("VYBE ADS ADMIN PANEL") ==================== -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-2 sm:p-6 bg-obsidian/95 backdrop-blur-2xl overflow-y-auto">
+    <div class="w-full max-w-6xl rounded-3xl bg-charcoal border border-white/15 shadow-[0_30px_120px_rgba(0,0,0,0.95)] overflow-hidden my-auto">
+      <!-- Admin Top Bar -->
+      <div class="px-6 py-4 bg-obsidian border-b border-white/10 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="w-3 h-3 rounded-full bg-cineOrange"></span>
+          <h2 class="font-display font-extrabold text-lg sm:text-xl tracking-wider text-white uppercase">
+            VYBE ADS ADMIN PANEL
+          </h2>
+          <span id="admin-cloud-sync-badge" class="hidden font-mono text-[10px] px-2.5 py-1 rounded-full bg-white/5 border border-white/15 text-cineSilver uppercase">
+            CONNECTING GLOBAL SYNC...
+          </span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span id="admin-auth-badge" class="hidden font-mono text-xs text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full">
+            AUTHENTICATED ADMIN (RATHISH R)
+          </span>
+          <button id="admin-logout-btn" class="hidden px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-red-500/80 text-white font-mono text-xs uppercase">
+            Logout
+          </button>
+          <button id="close-admin-btn" class="p-2 rounded-xl bg-white/10 hover:bg-cineOrange hover:text-obsidian text-white">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP A: Admin Security Login Gate -->
+      <div id="admin-login-view" class="p-8 sm:p-14 max-w-md mx-auto text-center">
+        <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-cineOrange/15 border border-cineOrange/40 flex items-center justify-center text-cineOrange">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-2xl text-white uppercase mb-2">Studio Admin Access</h3>
+        <p class="text-xs text-cineSilver mb-6 leading-relaxed">
+          Restricted exclusively to <strong class="text-white">RATHISH R</strong>. Clients cannot access this area. Sign in with your Admin Email &amp; Password to view and accept orders.
+        </p>
+
+        <form id="admin-login-form" class="space-y-4 text-left" autocomplete="off">
+          <div>
+            <label class="block font-mono text-[11px] uppercase tracking-wider text-cineSilver mb-1.5">Admin Email</label>
+            <input id="admin-email-input" type="email" required value="rathishrphotography2810@gmail.com" class="vybe-input" />
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] uppercase tracking-wider text-cineSilver mb-1.5">Admin Password</label>
+            <input id="admin-passcode-input" type="password" required placeholder="Enter Admin Password" autocomplete="new-password" class="vybe-input" />
+          </div>
+          <div id="admin-login-error" class="hidden p-3 rounded-xl bg-red-500/15 border border-red-500/40 text-red-300 text-xs"></div>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-cineOrange hover:bg-cineOrangeLight text-obsidian font-extrabold text-xs uppercase tracking-[0.2em] transition-all">
+            UNLOCK ADMIN DASHBOARD
+          </button>
+        </form>
+      </div>
+
+      <!-- STEP B: Authenticated Admin Workspace (Rendered strictly only when authenticated) -->
+      <div id="admin-workspace-view" class="hidden">
+        <!-- Admin Navigation Tabs -->
+        <div class="px-6 py-3 bg-surface border-b border-white/10 flex flex-wrap gap-2">
+          <button data-tab="tab-bookings" class="admin-tab-btn px-4 py-2 rounded-xl bg-cineOrange text-obsidian font-mono text-xs font-bold uppercase">
+            Customer Orders (<span id="admin-bookings-count">0</span>)
+          </button>
+          <button data-tab="tab-portfolio" class="admin-tab-btn px-4 py-2 rounded-xl bg-obsidian text-cineSilver hover:text-white font-mono text-xs uppercase">
+            Portfolio &amp; Showreel
+          </button>
+          <button data-tab="tab-services" class="admin-tab-btn px-4 py-2 rounded-xl bg-obsidian text-cineSilver hover:text-white font-mono text-xs uppercase">
+            Services Manager
+          </button>
+          <button data-tab="tab-careers" class="admin-tab-btn px-4 py-2 rounded-xl bg-obsidian text-cineSilver hover:text-white font-mono text-xs uppercase">
+            Careers &amp; Applications
+          </button>
+          <button data-tab="tab-assets" class="admin-tab-btn px-4 py-2 rounded-xl bg-obsidian text-cineSilver hover:text-white font-mono text-xs uppercase">
+            Brand Assets &amp; Messages
+          </button>
+        </div>
+
+        <div class="p-6 max-h-[75vh] overflow-y-auto space-y-6">
+          <!-- TAB 1: BOOKINGS / ORDERS MANAGER -->
+          <div id="tab-bookings" class="admin-tab-panel space-y-5">
+            <!-- Admin Order History Sub-Tabs & Summary Counters -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+              <button type="button" data-order-subtab="ALL" class="admin-subtab-btn p-3 rounded-2xl bg-cineOrange text-obsidian font-mono text-left transition-all">
+                <span class="block text-[10px] uppercase opacity-80">All History</span>
+                <span id="stat-all-orders" class="font-display font-extrabold text-xl">0</span>
+              </button>
+              <button type="button" data-order-subtab="Pending" class="admin-subtab-btn p-3 rounded-2xl bg-surface border border-white/10 text-white font-mono text-left hover:border-amber-400 transition-all">
+                <span class="block text-[10px] uppercase text-amber-300">Pending</span>
+                <span id="stat-pending-orders" class="font-display font-extrabold text-xl text-amber-300">0</span>
+              </button>
+              <button type="button" data-order-subtab="Accepted" class="admin-subtab-btn p-3 rounded-2xl bg-surface border border-white/10 text-white font-mono text-left hover:border-emerald-400 transition-all">
+                <span class="block text-[10px] uppercase text-emerald-300">Accepted</span>
+                <span id="stat-accepted-orders" class="font-display font-extrabold text-xl text-emerald-300">0</span>
+              </button>
+              <button type="button" data-order-subtab="Completed" class="admin-subtab-btn p-3 rounded-2xl bg-surface border border-white/10 text-white font-mono text-left hover:border-sky-400 transition-all">
+                <span class="block text-[10px] uppercase text-sky-300">Completed</span>
+                <span id="stat-completed-orders" class="font-display font-extrabold text-xl text-sky-300">0</span>
+              </button>
+              <button type="button" data-order-subtab="Rejected" class="admin-subtab-btn p-3 rounded-2xl bg-surface border border-white/10 text-white font-mono text-left hover:border-red-400 transition-all col-span-2 sm:col-span-1">
+                <span class="block text-[10px] uppercase text-red-300">Rejected</span>
+                <span id="stat-rejected-orders" class="font-display font-extrabold text-xl text-red-300">0</span>
+              </button>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 justify-between items-stretch sm:items-center">
+              <input id="admin-booking-search" type="text" placeholder="Search customer name, phone, service, or VYBE ID..." class="vybe-input sm:max-w-sm text-xs" />
+              <div class="flex flex-wrap items-center gap-2">
+                <select id="admin-booking-status-filter" class="vybe-input sm:max-w-[220px] text-xs">
+                  <option value="ALL">All Order History</option>
+                  <option value="Pending">Pending Acceptance</option>
+                  <option value="Accepted">Accepted Orders</option>
+                  <option value="Completed">Completed Orders</option>
+                  <option value="Rejected">Rejected Orders</option>
+                </select>
+                <button type="button" id="admin-refresh-orders-btn" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-cineOrange hover:text-obsidian text-white font-mono text-xs uppercase tracking-wider transition-colors">
+                  ↻ Sync All Orders
+                </button>
+              </div>
+            </div>
+            <!-- Global Sync Diagnostic & Multi-Device Info Banner -->
+            <div id="admin-sync-diagnostic" class="p-3.5 rounded-2xl bg-obsidian border border-white/10 flex flex-wrap items-center justify-between gap-2 text-xs text-cineSilver">
+              <span id="admin-sync-detail-text">Checking global order database...</span>
+              <span class="font-mono text-[11px] text-cineOrange">Full Order History &amp; Real-Time Admin Approval Active</span>
+            </div>
+            <div id="admin-bookings-list" class="space-y-4"></div>
+          </div>
+
+          <!-- TAB 2: PORTFOLIO & SHOWREEL MANAGER -->
+          <div id="tab-portfolio" class="admin-tab-panel hidden space-y-8">
+            <div class="p-5 rounded-2xl bg-surface border border-white/10">
+              <h4 class="font-display font-bold text-white text-base uppercase mb-3">Set Official Showreel Video</h4>
+              <form id="admin-showreel-form" class="flex flex-col sm:flex-row gap-3">
+                <input id="admin-showreel-url" type="url" required placeholder="Paste MP4 or YouTube URL for Showreel..." class="vybe-input flex-1 text-xs" />
+                <button type="submit" class="px-6 py-3 rounded-xl bg-cineOrange text-obsidian font-bold text-xs uppercase tracking-wider">Save Showreel</button>
+              </form>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-surface border border-white/10">
+              <h4 class="font-display font-bold text-white text-base uppercase mb-4">Upload New Real Portfolio Project</h4>
+              <form id="admin-add-project-form" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <input id="proj-title" type="text" required placeholder="Project Title *" class="vybe-input text-xs" />
+                <select id="proj-category" class="vybe-input text-xs">
+                  <option value="Documentary Films">Documentary Films</option>
+                  <option value="Short Films">Short Films</option>
+                  <option value="Wedding Films">Wedding Films</option>
+                  <option value="Commercial Shoots">Commercial Shoots</option>
+                  <option value="Company Shoots">Company Shoots</option>
+                  <option value="Promotional Videos">Promotional Videos</option>
+                  <option value="Instagram Reels">Instagram Reels</option>
+                  <option value="Social Media Projects">Social Media Projects</option>
+                  <option value="Cinematography">Cinematography</option>
+                  <option value="Color Grading">Color Grading</option>
+                </select>
+                <select id="proj-media-type" class="vybe-input text-xs">
+                  <option value="video">Video (YouTube / MP4 Link)</option>
+                  <option value="image">Photograph / Poster (Image URL or File Upload)</option>
+                </select>
+                <input id="proj-media-url" type="text" placeholder="Media URL (YouTube / MP4 / Image URL)" class="vybe-input text-xs" />
+                <div class="sm:col-span-2">
+                  <label class="block font-mono text-[10px] text-cineSilver uppercase mb-1">Or Upload Image File Directly (Max 800KB)</label>
+                  <input id="proj-file-input" type="file" accept="image/*" class="vybe-input text-xs" />
+                </div>
+                <textarea id="proj-desc" rows="2" required placeholder="Real project description & camera/editing details *" class="vybe-input sm:col-span-2 text-xs"></textarea>
+                <button type="submit" class="sm:col-span-2 py-3 rounded-xl bg-cineOrange text-obsidian font-bold text-xs uppercase tracking-wider">Publish Project to Portfolio</button>
+              </form>
+            </div>
+
+            <div id="admin-projects-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          </div>
+
+          <!-- TAB 3: SERVICES MANAGER -->
+          <div id="tab-services" class="admin-tab-panel hidden space-y-6">
+            <form id="admin-add-service-form" class="p-5 rounded-2xl bg-surface border border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <input id="new-service-name" type="text" required placeholder="New Service Title *" class="vybe-input text-xs" />
+              <input id="new-service-desc" type="text" required placeholder="Service Description *" class="vybe-input text-xs" />
+              <button type="submit" class="py-3 rounded-xl bg-cineOrange text-obsidian font-bold text-xs uppercase tracking-wider">+ Add Service</button>
+            </form>
+            <div id="admin-services-list" class="space-y-3"></div>
+          </div>
+
+          <!-- TAB 4: CAREERS MASTER TOGGLE & APPLICATIONS -->
+          <div id="tab-careers" class="admin-tab-panel hidden space-y-6">
+            <div class="p-5 rounded-2xl bg-surface border border-cineOrange/40 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <h4 class="font-display font-bold text-white text-base uppercase">Job Openings Master Control</h4>
+                <p class="text-xs text-cineSilver">Default is OFF. Turn ON to display job vacancies &amp; application form on the public website.</p>
+              </div>
+              <button id="admin-careers-master-btn" class="px-6 py-3 rounded-full font-mono text-xs font-bold uppercase tracking-wider transition-all">
+                STATUS: OFF
+              </button>
+            </div>
+
+            <form id="admin-add-job-form" class="p-5 rounded-2xl bg-surface border border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <input id="job-role-title" type="text" required placeholder="Position Title (e.g. Video Editor)" class="vybe-input text-xs" />
+              <input id="job-role-type" type="text" required placeholder="Type (e.g. Full-Time / Freelance)" class="vybe-input text-xs" />
+              <button type="submit" class="py-3 rounded-xl bg-cineOrange text-obsidian font-bold text-xs uppercase">+ Add Vacancy</button>
+            </form>
+
+            <div id="admin-jobs-list" class="space-y-2"></div>
+
+            <div class="pt-4 border-t border-white/10">
+              <h4 class="font-display font-bold text-white text-base uppercase mb-3">Submitted Job Applications</h4>
+              <div id="admin-applications-list" class="space-y-3"></div>
+            </div>
+          </div>
+
+          <!-- TAB 5: BRAND ASSETS & CONTACT MESSAGES -->
+          <div id="tab-assets" class="admin-tab-panel hidden space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="p-5 rounded-2xl bg-surface border border-white/10 space-y-3">
+                <h4 class="font-display font-bold text-white text-sm uppercase">Upload Custom VYBE ADS Logo</h4>
+                <p class="text-xs text-cineSilver">Optional: Upload a custom replacement VYBE ADS CREATIVES logo image.</p>
+                <input id="upload-logo-file" type="file" accept="image/*" class="vybe-input text-xs" />
+                <button id="save-logo-btn" type="button" class="w-full py-2.5 rounded-xl bg-cineOrange text-obsidian font-bold text-xs uppercase">Apply Custom Logo</button>
+              </div>
+              <div class="p-5 rounded-2xl bg-surface border border-white/10 space-y-3">
+                <h4 class="font-display font-bold text-white text-sm uppercase">Upload Original Rathish R Photograph</h4>
+                <p class="text-xs text-cineSilver">Upload Rathish R's original photograph (preserves original facial identity &amp; aspect ratio).</p>
+                <input id="upload-portrait-file" type="file" accept="image/*" class="vybe-input text-xs" />
+                <button id="save-portrait-btn" type="button" class="w-full py-2.5 rounded-xl bg-cineOrange text-obsidian font-bold text-xs uppercase">Apply Original Photograph</button>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="font-display font-bold text-white text-base uppercase mb-3">Contact Form Messages</h4>
+              <div id="admin-messages-list" class="space-y-3"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FIREBASE & APPLICATION LOGIC ==================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, addDoc, getDocs, updateDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    /* -------------------- 1. INTRO PRELOADER -------------------- */
+    const introLoader = document.getElementById('intro-loader');
+    const introBar = document.getElementById('intro-bar');
+    let loadPct = 0;
+    const loaderTimer = setInterval(() => {
+      loadPct += 35;
+      if (loadPct >= 100) {
+        loadPct = 100;
+        introBar.style.width = '100%';
+        clearInterval(loaderTimer);
+        setTimeout(() => {
+          introLoader.style.opacity = '0';
+          setTimeout(() => introLoader.style.display = 'none', 600);
+        }, 250);
+      } else {
+        introBar.style.width = loadPct + '%';
+      }
+    }, 90);
+
+    document.getElementById('year-span').textContent = new Date().getFullYear();
+
+    /* -------------------- 2. WEB AUDIO SYNTHESIZED UI SFX (DEFAULT OFF) -------------------- */
+    let sfxEnabled = false;
+    let audioCtx = null;
+
+    function playTone(freq = 520, duration = 0.045, type = 'sine', vol = 0.06) {
+      if (!sfxEnabled) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (_) {}
+    }
+
+    function playSuccessChime() {
+      if (!sfxEnabled) return;
+      playTone(587.33, 0.09, 'triangle', 0.08);
+      setTimeout(() => playTone(880, 0.16, 'triangle', 0.08), 80);
+    }
+
+    const sfxToggleBtn = document.getElementById('sfx-toggle-btn');
+    const sfxDot = document.getElementById('sfx-dot');
+    const sfxLabel = document.getElementById('sfx-label');
+
+    sfxToggleBtn.addEventListener('click', () => {
+      sfxEnabled = !sfxEnabled;
+      sfxDot.className = sfxEnabled ? 'w-2 h-2 rounded-full bg-cineOrange animate-pulse' : 'w-2 h-2 rounded-full bg-zinc-600';
+      sfxLabel.textContent = sfxEnabled ? 'SFX: ON' : 'SFX: OFF';
+      if (sfxEnabled) playSuccessChime();
+    });
+
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('.sfx-click')) playTone(620, 0.04, 'sine', 0.05);
+      if (e.target.closest('.sfx-nav')) playTone(440, 0.035, 'sine', 0.04);
+    });
+
+    /* -------------------- 3. BILINGUAL TRANSLATION (EN | தமிழ்) -------------------- */
+    const translations = {
+      en: {
+        nav_home: 'HOME',
+        nav_about: 'ABOUT',
+        nav_services: 'SERVICES',
+        nav_portfolio: 'PORTFOLIO',
+        nav_showreel: 'SHOWREEL',
+        nav_booking: 'BOOKING',
+        nav_orders: 'MY ORDERS',
+        nav_careers: 'CAREERS',
+        nav_contact: 'CONTACT',
+        nav_admin: 'ADMIN',
+        hero_tagline: 'WE CREATE. WE CAPTURE. WE INSPIRE.',
+        hero_subtitle: 'VIDEO EDITOR | CINEMATOGRAPHER | COLORIST',
+        hero_desc: 'Turning Creative Ideas Into Cinematic Experiences.',
+        btn_explore: 'EXPLORE WORK',
+        btn_book_service: 'BOOK A SERVICE',
+        btn_my_orders: 'MY ORDERS & STATUS',
+        metric_exp: 'Since April 2021',
+        metric_weddings: 'Wedding Events',
+        metric_docs: 'Documentary Films',
+        about_badge: '6 YEARS OF CREATIVE EXPERIENCE • SINCE APRIL 2021',
+        about_heading: 'ABOUT US',
+        about_desc: 'I am Rathish R, Founder and Creative Director of VYBE ADS CREATIVES. I specialize in filmmaking, cinematography, video editing, color grading, wedding events, commercial production and social media content.',
+        services_heading: 'OUR CREATIVE SERVICES',
+        services_sub: 'Select any service below to open its tailored booking form with dedicated project requirements.',
+        reels_banner_heading: 'NEED PROFESSIONAL INSTAGRAM REELS?',
+        reels_banner_desc: 'We create professional and creative reels for businesses, brands and personal social media pages.',
+        btn_book_reels: 'BOOK YOUR REELS VIDEO',
+        portfolio_heading: 'OUR CREATIVE WORK',
+        showreel_heading: 'OUR SHOWREEL',
+        showreel_desc: 'A collection of our best creative and cinematic work.',
+        booking_heading: 'BOOK YOUR SERVICE WITH VYBE ADS',
+        my_orders_heading: 'MY ORDERS & APPROVAL STATUS',
+        btn_track: 'FIND ORDER',
+        btn_submit_booking: 'SUBMIT BOOKING & SEND TO WHATSAPP',
+        careers_heading: 'JOIN OUR CREATIVE TEAM',
+        careers_desc: 'Be part of the VYBE ADS CREATIVES team.',
+        contact_heading: "LET'S CREATE SOMETHING AMAZING",
+        book_now: 'BOOK NOW'
+      },
+      ta: {
+        nav_home: 'முகப்பு',
+        nav_about: 'எங்களை பற்றி',
+        nav_services: 'சேவைகள்',
+        nav_portfolio: 'படைப்புகள்',
+        nav_showreel: 'ஷோரீல்',
+        nav_booking: 'முன்பதிவு',
+        nav_orders: 'எனது ஆர்டர்கள்',
+        nav_careers: 'வேலைவாய்ப்பு',
+        nav_contact: 'தொடர்பு',
+        nav_admin: 'நிர்வாகம்',
+        hero_tagline: 'நாம் உருவாக்குகிறோம். நாம் படம்பிடிக்கிறோம். நாம் ஊக்குவிக்கிறோம்.',
+        hero_subtitle: 'வீடியோ எடிட்டர் | ஒளிப்பதிவாளர் | கலரிஸ்ட்',
+        hero_desc: 'படைப்புச் சிந்தனைகளை சினிமா அனுபவங்களாக மாற்றுகிறோம்.',
+        btn_explore: 'படைப்புகளைப் பாருங்கள்',
+        btn_book_service: 'சேவையை முன்பதிவு செய்க',
+        btn_my_orders: 'எனது ஆர்டர்கள்',
+        metric_exp: 'ஏப்ரல் 2021 முதல்',
+        metric_weddings: 'திருமண நிகழ்வுகள்',
+        metric_docs: 'ஆவணப்படங்கள்',
+        about_badge: '6 ஆண்டுகள் படைப்பு அனுபவம் • ஏப்ரல் 2021 முதல்',
+        about_heading: 'எங்களை பற்றி',
+        about_desc: 'நான் ரத்தீஷ் ஆர், VYBE ADS CREATIVES நிறுவனத்தின் நிறுவனர் மற்றும் கிரியேட்டிவ் டைரக்டர். திரைப்பட உருவாக்கம், ஒளிப்பதிவு, வீடியோ எடிட்டிங், கலர் கிரேடிங், திருமண நிகழ்வுகள், வணிக விளம்பரங்கள் மற்றும் சமூக ஊடக உள்ளடக்கங்களில் நிபுணத்துவம் பெற்றவர்.',
+        services_heading: 'எங்கள் படைப்பு சேவைகள்',
+        services_sub: 'பிரத்யேக முன்பதிவு படிவத்தைத் திறக்க கீழே உள்ள எந்தவொரு சேவையையும் தேர்ந்தெடுக்கவும்.',
+        reels_banner_heading: 'தொழில்முறை இன்ஸ்டாகிராம் ரீல்ஸ் தேவையா?',
+        reels_banner_desc: 'வணிகங்கள், பிராண்டுகள் மற்றும் தனிப்பட்ட சமூக ஊடகப் பக்கங்களுக்கு நாங்கள் தொழில்முறை மற்றும் ஆக்கப்பூர்வமான ரீல்ஸ்களை உருவாக்குகிறோம்.',
+        btn_book_reels: 'ரீல்ஸ் வீடியோ முன்பதிவு செய்க',
+        portfolio_heading: 'எங்கள் படைப்புகள்',
+        showreel_heading: 'எங்கள் ஷோரீல்',
+        showreel_desc: 'எங்கள் சிறந்த படைப்பு மற்றும் சினிமா வேலைகளின் தொகுப்பு.',
+        booking_heading: 'VYBE ADS உடன் உங்கள் சேவையை முன்பதிவு செய்க',
+        my_orders_heading: 'எனது ஆர்டர்கள் & ஒப்புதல் நிலை',
+        btn_track: 'ஆர்டர் தேடு',
+        btn_submit_booking: 'முன்பதிவு செய்து WHATSAPP-க்கு அனுப்பவும்',
+        careers_heading: 'எங்கள் படைப்புக் குழுவில் இணையுங்கள்',
+        careers_desc: 'VYBE ADS CREATIVES குழுவின் ஒரு அங்கமாக இருங்கள்.',
+        contact_heading: 'அற்புதமான ஒன்றை ஒன்றாக உருவாக்குவோம்',
+        book_now: 'இப்போதே முன்பதிவு செய்க'
+      }
+    };
+
+    let currentLang = localStorage.getItem('vybe_lang') || 'en';
+    const langEnBtn = document.getElementById('lang-en-btn');
+    const langTaBtn = document.getElementById('lang-ta-btn');
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      localStorage.setItem('vybe_lang', lang);
+      document.documentElement.lang = lang;
+
+      if (lang === 'en') {
+        langEnBtn.className = 'px-2.5 py-1 rounded-full bg-cineOrange text-obsidian font-bold transition-all';
+        langTaBtn.className = 'px-2.5 py-1 rounded-full text-cineSilver hover:text-white transition-all';
+      } else {
+        langTaBtn.className = 'px-2.5 py-1 rounded-full bg-cineOrange text-obsidian font-bold transition-all';
+        langEnBtn.className = 'px-2.5 py-1 rounded-full text-cineSilver hover:text-white transition-all';
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      renderServices();
+      renderCustomerOrders();
+      renderCareersSection();
+    }
+
+    langEnBtn.addEventListener('click', () => { applyLanguage('en'); playTone(680, 0.04); });
+    langTaBtn.addEventListener('click', () => { applyLanguage('ta'); playTone(680, 0.04); });
+
+    /* -------------------- 4. DEFAULT SERVICES & SERVICE-SPECIFIC FORM SCHEMAS -------------------- */
+    const defaultServicesList = [
+      { id: 'srv-1', name: 'Wedding Photography & Videography', taName: 'திருமண புகைப்படம் & வீடியோகிராபி', description: 'Professional wedding photography and cinematic wedding films.', enabled: true },
+      { id: 'srv-2', name: 'Event Photography & Videography', taName: 'நிகழ்வு புகைப்படம் & வீடியோகிராபி', description: 'Birthday, engagement, reception and special event coverage.', enabled: true },
+      { id: 'srv-3', name: 'Short Film Production', taName: 'குறும்பட தயாரிப்பு', description: 'Complete short film production, scripting coordination, cinematography, direction and editing.', enabled: true },
+      { id: 'srv-4', name: 'Documentary Film Production', taName: 'ஆவணப்பட தயாரிப்பு', description: 'Professional documentary filmmaking, interviews, storytelling and cinematic editing.', enabled: true },
+      { id: 'srv-5', name: 'Company Shoot', taName: 'நிறுவன படப்பிடிப்பு', description: 'Corporate videos, company profiles, office shoots and business promotional films.', enabled: true },
+      { id: 'srv-6', name: 'Corporate Promotional Shoot', taName: 'கார்ப்பரேட் விளம்பர படப்பிடிப்பு', description: 'Creative promotional videos for companies and businesses.', enabled: true },
+      { id: 'srv-7', name: 'Social Media Handling', taName: 'சமூக ஊடக மேலாண்மை', description: 'Social media page management, content planning, reels creation and promotional posts.', enabled: true },
+      { id: 'srv-8', name: 'Instagram Reels Creation', taName: 'இன்ஸ்டாகிராம் ரீல்ஸ் உருவாக்கம்', description: 'Creative reels for businesses, brands and individuals.', enabled: true },
+      { id: 'srv-9', name: 'Business Promotional Videos', taName: 'வணிக விளம்பர வீடியோக்கள்', description: 'Professional commercial and business promotion videos.', enabled: true },
+      { id: 'srv-10', name: 'Product Shoot', taName: 'தயாரிப்பு புகைப்படம் & வீடியோ', description: 'Professional product photography and promotional video shoots.', enabled: true },
+      { id: 'srv-11', name: 'Video Editing', taName: 'வீடியோ எடிட்டிங்', description: 'Professional video editing and cinematic finishing.', enabled: true },
+      { id: 'srv-12', name: 'Cinematography', taName: 'ஒளிப்பதிவு', description: 'Professional camera work and visual storytelling.', enabled: true },
+      { id: 'srv-13', name: 'Color Grading', taName: 'கலர் கிரேடிங்', description: 'Professional cinematic color correction and grading.', enabled: true }
+    ];
+
+    function getFieldsForService(serviceName) {
+      const s = serviceName.toLowerCase();
+
+      if (s.includes('wedding')) {
+        return [
+          { name: 'Customer Name', label: 'Customer Name *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Wedding Date', label: 'Wedding Date *', type: 'date', required: true },
+          { name: 'Wedding Venue', label: 'Wedding Venue / Location *', type: 'text', required: true },
+          { name: 'Wedding Type', label: 'Wedding Type (Traditional / Destination / Intimate)', type: 'text', required: false },
+          { name: 'Photography Required', label: 'Photography Required', type: 'select', options: ['Yes - Candid & Traditional', 'Candid Only', 'Traditional Only', 'No'] },
+          { name: 'Videography Required', label: 'Videography Required', type: 'select', options: ['Yes - Full Coverage', 'Highlight Only', 'No'] },
+          { name: 'Cinematic Wedding Film Required', label: 'Cinematic Wedding Film Required', type: 'select', options: ['Yes', 'No'] },
+          { name: 'Additional Requirements', label: 'Additional Requirements (Drone, LED Wall, Album, etc.)', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('event') || s.includes('engagement') || s.includes('reception') || s.includes('birthday')) {
+        return [
+          { name: 'Customer Name', label: 'Customer Name *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Event Category', label: 'Event Category', type: 'select', options: ['Engagement', 'Reception', 'Birthday Event', 'Corporate Event', 'Puberty / Naming Ceremony', 'Other Event'] },
+          { name: 'Event Date', label: 'Event Date *', type: 'date', required: true },
+          { name: 'Event Venue', label: 'Event Venue *', type: 'text', required: true },
+          { name: 'Event Duration', label: 'Event Duration (e.g. Half Day / Full Day)', type: 'text', required: false },
+          { name: 'Photography or Videography', label: 'Photography or Videography', type: 'select', options: ['Both Photography & Videography', 'Photography Only', 'Videography Only'] },
+          { name: 'Additional Requirements', label: 'Additional Requirements', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('short film')) {
+        return [
+          { name: 'Customer Name', label: 'Customer / Producer Name *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Film Title', label: 'Film Title *', type: 'text', required: true },
+          { name: 'Genre', label: 'Genre (Drama, Thriller, Romance, Action, etc.)', type: 'text', required: false },
+          { name: 'Expected Duration', label: 'Expected Duration (Minutes)', type: 'text', required: false },
+          { name: 'Shooting Location', label: 'Shooting Location *', type: 'text', required: true },
+          { name: 'Required Production Services', label: 'Required Production Services', type: 'select', options: ['Complete End-to-End Production', 'Cinematography & Lighting Only', 'Editing & Color Grading Only', 'Direction + DOP + Post'] },
+          { name: 'Expected Production Date', label: 'Expected Production Date *', type: 'date', required: true },
+          { name: 'Budget Range', label: 'Budget Range (Optional)', type: 'text', required: false },
+          { name: 'Film Concept', label: 'Film Concept / Logline *', type: 'textarea', full: true, required: true },
+          { name: 'Project Description', label: 'Detailed Production Notes', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('documentary')) {
+        return [
+          { name: 'Customer Name', label: 'Customer / Organization Name *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Documentary Topic', label: 'Documentary Topic *', type: 'text', required: true },
+          { name: 'Documentary Purpose', label: 'Documentary Purpose (Festival / Brand / Social Impact / TV)', type: 'text', required: false },
+          { name: 'Expected Duration', label: 'Expected Duration', type: 'text', required: false },
+          { name: 'Interview Requirements', label: 'Interview Setup Requirements', type: 'select', options: ['Multi-Cam Interview + B-Roll', 'Single-Cam Interview + B-Roll', 'Observational / No Interviews'] },
+          { name: 'Shooting Location', label: 'Shooting Location *', type: 'text', required: true },
+          { name: 'Expected Shooting Date', label: 'Expected Shooting Date *', type: 'date', required: true },
+          { name: 'Budget Range', label: 'Budget Range (Optional)', type: 'text', required: false },
+          { name: 'Additional Details', label: 'Additional Details', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('company') || s.includes('corporate')) {
+        return [
+          { name: 'Company Name', label: 'Company Name *', type: 'text', required: true },
+          { name: 'Contact Person', label: 'Contact Person *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Email', label: 'Corporate Email *', type: 'email', required: true },
+          { name: 'Type of Company Shoot', label: 'Type of Company Shoot', type: 'select', options: ['Company Profile Film', 'Corporate Promotional Shoot', 'Office / Factory Walkthrough', 'Client Testimonial / Case Study'] },
+          { name: 'Office Location', label: 'Office / Shoot Location *', type: 'text', required: true },
+          { name: 'Shooting Date', label: 'Shooting Date *', type: 'date', required: true },
+          { name: 'Number of Videos', label: 'Number of Videos Required', type: 'number', required: false },
+          { name: 'Budget Range', label: 'Budget Range (Optional)', type: 'text', required: false },
+          { name: 'Video Requirements', label: 'Video & Scripting Requirements', type: 'textarea', full: true },
+          { name: 'Additional Details', label: 'Additional Details', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('social media')) {
+        return [
+          { name: 'Business or Brand Name', label: 'Business or Brand Name *', type: 'text', required: true },
+          { name: 'Contact Person', label: 'Contact Person *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Instagram Page Link', label: 'Instagram Page Link', type: 'text', required: false },
+          { name: 'Facebook Page Link', label: 'Facebook Page Link', type: 'text', required: false },
+          { name: 'Required Platforms', label: 'Required Platforms', type: 'select', options: ['Instagram & Facebook', 'Instagram Only', 'Instagram + YouTube Shorts + FB'] },
+          { name: 'Social Media Handling or Content Creation', label: 'Service Scope', type: 'select', options: ['Full Page Handling + Content Creation', 'Content Creation Only (Shoot & Edit)', 'Poster & Reels Design Only'] },
+          { name: 'Monthly Reels Requirement', label: 'Monthly Reels Requirement (e.g. 8 / 12 / 20 Reels)', type: 'text', required: false },
+          { name: 'Posting Requirements', label: 'Monthly Posters / Stories Requirement', type: 'text', required: false },
+          { name: 'Monthly Budget', label: 'Monthly Budget Range (Optional)', type: 'text', required: false },
+          { name: 'Additional Details', label: 'Brand Goals & Additional Details', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('reels')) {
+        return [
+          { name: 'Name', label: 'Your Name / Brand Name *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Reels Category', label: 'Reels Category', type: 'select', options: ['Business Promotional Reels', 'Product Reels', 'Instagram Reels', 'Event Highlight Reels', 'Personal Branding Reels', 'Company Promotional Reels', 'Editing Only'] },
+          { name: 'Number of Videos', label: 'Number of Reels Videos *', type: 'number', required: true },
+          { name: 'Shooting Required or Editing Only', label: 'Production Mode', type: 'select', options: ['Shooting + Editing (Complete)', 'Editing Only (Raw Footage Provided)'] },
+          { name: 'Shooting Location', label: 'Shooting Location', type: 'text', required: false },
+          { name: 'Preferred Date', label: 'Preferred Date *', type: 'date', required: true },
+          { name: 'Additional Details', label: 'Reference Ideas & Additional Details', type: 'textarea', full: true }
+        ];
+      }
+
+      if (s.includes('editing') || s.includes('color grading') || s.includes('cinematography')) {
+        return [
+          { name: 'Customer Name', label: 'Customer Name *', type: 'text', required: true },
+          { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+          { name: 'Video Type', label: 'Project / Video Type (YouTube, Commercial, Short Film, Wedding, Reel)', type: 'text', required: true },
+          { name: 'Video Duration', label: 'Expected Final Duration', type: 'text', required: false },
+          { name: 'Reference Video Link', label: 'Reference Video / Google Drive Link', type: 'text', required: false },
+          { name: 'Delivery Deadline', label: 'Preferred Date / Delivery Deadline *', type: 'date', required: true },
+          { name: 'Editing Requirements', label: 'Editing / Color Grading / Camera Requirements *', type: 'textarea', full: true, required: true },
+          { name: 'Additional Details', label: 'Additional Details', type: 'textarea', full: true }
+        ];
+      }
+
+      /* General / Product / Business Promotional / Other Services */
+      return [
+        { name: 'Customer Name', label: 'Customer Name *', type: 'text', required: true },
+        { name: 'Phone Number', label: 'Phone Number *', type: 'tel', required: true },
+        { name: 'Email Address', label: 'Email Address *', type: 'email', required: true },
+        { name: 'Event or Project Date', label: 'Event or Project Date *', type: 'date', required: true },
+        { name: 'Project Location', label: 'Project Location *', type: 'text', required: true },
+        { name: 'Project Duration', label: 'Project Duration', type: 'text', required: false },
+        { name: 'Number of Videos Required', label: 'Number of Videos Required', type: 'number', required: false },
+        { name: 'Budget Range', label: 'Budget Range (Optional)', type: 'text', required: false },
+        { name: 'Project Description', label: 'Project Description *', type: 'textarea', full: true, required: true },
+        { name: 'Additional Requirements', label: 'Additional Requirements', type: 'textarea', full: true }
+      ];
+    }
+
+    const serviceSelectEl = document.getElementById('booking-service-select');
+    const dynamicFieldsContainer = document.getElementById('dynamic-fields-container');
+
+    function renderDynamicBookingFields(serviceName) {
+      const schema = getFieldsForService(serviceName);
+      dynamicFieldsContainer.innerHTML = schema.map(field => {
+        const colSpan = field.full ? 'sm:col-span-2' : '';
+        const reqAttr = field.required ? 'required' : '';
+        if (field.type === 'select') {
+          return `
+            <div class="${colSpan}">
+              <label class="block font-mono text-[11px] uppercase tracking-wider text-cineSilver mb-1.5">${field.label}</label>
+              <select name="${field.name}" ${reqAttr} class="vybe-input">
+                ${field.options.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
+              </select>
+            </div>
+          `;
+        }
+        if (field.type === 'textarea') {
+          return `
+            <div class="${colSpan}">
+              <label class="block font-mono text-[11px] uppercase tracking-wider text-cineSilver mb-1.5">${field.label}</label>
+              <textarea name="${field.name}" rows="3" ${reqAttr} class="vybe-input resize-none"></textarea>
+            </div>
+          `;
+        }
+        return `
+          <div class="${colSpan}">
+            <label class="block font-mono text-[11px] uppercase tracking-wider text-cineSilver mb-1.5">${field.label}</label>
+            <input type="${field.type}" name="${field.name}" ${reqAttr} class="vybe-input" />
+          </div>
+        `;
+      }).join('');
+    }
+
+    renderDynamicBookingFields(serviceSelectEl.value);
+    serviceSelectEl.addEventListener('change', (e) => {
+      renderDynamicBookingFields(e.target.value);
+    });
+
+    window.openServiceBooking = function(serviceName) {
+      playTone(720, 0.05);
+      let found = false;
+      for (const opt of serviceSelectEl.options) {
+        if (opt.value === serviceName) {
+          serviceSelectEl.value = serviceName;
+          found = true;
+          break;
+        }
+      }
+      if (!found) {
+        const newOpt = new Option(serviceName, serviceName, true, true);
+        serviceSelectEl.add(newOpt);
+      }
+      renderDynamicBookingFields(serviceName);
+      document.getElementById('booking-receipt').classList.add('hidden');
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.resetBookingReceipt = function() {
+      document.getElementById('booking-receipt').classList.add('hidden');
+      document.getElementById('dynamic-booking-form').reset();
+      renderDynamicBookingFields(serviceSelectEl.value);
+    };
+
+    /* -------------------- 5. GLOBAL CROSS-DEVICE + LOCAL ORDER STORAGE -------------------- */
+    const LOCAL_BOOKINGS_KEY = 'vybe_ads_all_bookings_v1';
+    const MY_ORDER_REFS_KEY = 'vybe_ads_my_order_refs_v1';
+    // Shared Global Cloud Relay Channel (Ensures orders placed on any phone/PC reach Admin Panel even when hosted outside Firebase sandbox)
+    const GLOBAL_RELAY_CHANNEL = 'vybe_ads_creatives_global_orders_rathish_r_2026_v1';
+    const GLOBAL_RELAY_BASE = 'https://ntfy.sh';
+
+    function loadLocalBookings() {
+      try {
+        return JSON.parse(localStorage.getItem(LOCAL_BOOKINGS_KEY) || '[]');
+      } catch (_) {
+        return [];
+      }
+    }
+
+    function saveLocalBookings(list) {
+      try {
+        localStorage.setItem(LOCAL_BOOKINGS_KEY, JSON.stringify(list));
+      } catch (_) {}
+    }
+
+    function getMyOrderRefs() {
+      try {
+        return JSON.parse(localStorage.getItem(MY_ORDER_REFS_KEY) || '[]');
+      } catch (_) {
+        return [];
+      }
+    }
+
+    function addMyOrderRef(refId) {
+      const refs = getMyOrderRefs();
+      if (!refs.includes(refId)) {
+        refs.unshift(refId);
+        localStorage.setItem(MY_ORDER_REFS_KEY, JSON.stringify(refs));
+      }
+    }
+
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    const appId = typeof __app_id !== 'undefined' ? __app_id : 'vybe-ads-creatives-app';
+
+    let allBookings = loadLocalBookings();
+    let allProjects = [];
+    let allServices = [...defaultServicesList];
+    let allJobs = [
+      { id: 'job-1', title: 'Video Editor', type: 'Full-Time / Project-Based' },
+      { id: 'job-2', title: 'Cinematographer', type: 'Full-Time / Shoot-Based' },
+      { id: 'job-3', title: 'Graphic Designer', type: 'Part-Time / Full-Time' },
+      { id: 'job-4', title: 'Social Media Manager', type: 'Full-Time' },
+      { id: 'job-5', title: 'Creative Intern', type: 'Internship (Mayiladuthurai)' }
+    ];
+    let allApplications = [];
+    let allMessages = [];
+    let studioSettings = {
+      careersEnabled: false,
+      showreelUrl: '',
+      logoDataUrl: '',
+      portraitDataUrl: ''
+    };
+
+    // Track authoritative local Admin decisions in-memory & localStorage so background polling NEVER overwrites an Admin's Accept/Complete/Reject action with stale Pending events
+    const ADMIN_DECISIONS_KEY = 'vybe_ads_admin_decisions_v1';
+    function loadAdminDecisions() {
+      try {
+        return JSON.parse(localStorage.getItem(ADMIN_DECISIONS_KEY) || '{}');
+      } catch (_) {
+        return {};
+      }
+    }
+    function saveAdminDecision(bookingRef, decisionObj) {
+      try {
+        const all = loadAdminDecisions();
+        all[bookingRef] = decisionObj;
+        localStorage.setItem(ADMIN_DECISIONS_KEY, JSON.stringify(all));
+      } catch (_) {}
+    }
+
+    function getStatusPriority(status) {
+      // Higher priority means Admin has acted on the order; Pending (0) should NEVER overwrite an Admin decision (1+) unless explicitly reset
+      if (status === 'Completed') return 3;
+      if (status === 'Accepted' || status === 'Confirmed') return 2;
+      if (status === 'Rejected') return 2;
+      return 0;
+    }
+
+    function mergeBookings(incomingList) {
+      const adminDecisions = loadAdminDecisions();
+      const currentMap = new Map();
+
+      loadLocalBookings().forEach(item => {
+        if (item && item.bookingRef) currentMap.set(item.bookingRef, item);
+      });
+
+      allBookings.forEach(item => {
+        if (item && item.bookingRef) {
+          const prev = currentMap.get(item.bookingRef) || {};
+          currentMap.set(item.bookingRef, { ...prev, ...item });
+        }
+      });
+
+      incomingList.forEach(item => {
+        if (!item || !item.bookingRef) return;
+        const prev = currentMap.get(item.bookingRef) || {};
+        const prevUpdated = Number(prev.updatedAt || prev.createdAt || 0);
+        const nextUpdated = Number(item.updatedAt || item.createdAt || 0);
+        const prevPrio = getStatusPriority(prev.status);
+        const nextPrio = getStatusPriority(item.status);
+
+        // If an Admin decision already exists (Accepted/Completed/Rejected) and incoming event is a stale 'Pending' replay from relay, NEVER downgrade it back to Pending!
+        if (prevPrio > 0 && nextPrio === 0 && !item.adminOverride) {
+          currentMap.set(item.bookingRef, { ...item, ...prev });
+        } else if (nextPrio > prevPrio || nextUpdated >= prevUpdated) {
+          currentMap.set(item.bookingRef, { ...prev, ...item });
+        } else {
+          currentMap.set(item.bookingRef, { ...item, ...prev });
+        }
+      });
+
+      // Enforce authoritative Admin decisions map as final safeguard
+      Object.entries(adminDecisions).forEach(([ref, dec]) => {
+        if (currentMap.has(ref) && dec) {
+          const existing = currentMap.get(ref);
+          const existingUpdated = Number(existing.updatedAt || 0);
+          const decUpdated = Number(dec.updatedAt || 0);
+          if (decUpdated >= existingUpdated || getStatusPriority(dec.status) >= getStatusPriority(existing.status)) {
+            currentMap.set(ref, { ...existing, ...dec });
+          }
+        }
+      });
+
+      allBookings = Array.from(currentMap.values())
+        .filter(b => !b.deleted)
+        .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+
+      saveLocalBookings(allBookings);
+      updateOrderBadges();
+      renderAdminBookings();
+      renderCustomerOrders();
+    }
+
+    /* Cross-Device Global Relay Sync (Works across ALL phones, laptops, incognito windows & static hosts) */
+    async function publishOrderEventToGlobalRelay(orderPayload) {
+      try {
+        await fetch(`${GLOBAL_RELAY_BASE}/${GLOBAL_RELAY_CHANNEL}`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(orderPayload)
+        });
+      } catch (err) {
+        console.warn('Global relay publish fallback:', err);
+      }
+    }
+
+    async function fetchGlobalRelayOrders() {
+      try {
+        const res = await fetch(`${GLOBAL_RELAY_BASE}/${GLOBAL_RELAY_CHANNEL}/json?poll=1&since=all`, {
+          cache: 'no-store'
+        });
+        if (!res.ok) return false;
+        const rawText = await res.text();
+        if (!rawText.trim()) return true;
+
+        const lines = rawText.trim().split('\n');
+        // Collapse relay events by bookingRef in chronological order BEFORE merging so latest status always wins cleanly
+        const collapsedByRef = new Map();
+        for (const line of lines) {
+          try {
+            const envelope = JSON.parse(line);
+            if (envelope && envelope.message) {
+              const parsed = JSON.parse(envelope.message);
+              if (parsed && parsed.bookingRef) {
+                const prev = collapsedByRef.get(parsed.bookingRef);
+                if (!prev) {
+                  collapsedByRef.set(parsed.bookingRef, parsed);
+                } else {
+                  const prevTs = Number(prev.updatedAt || prev.createdAt || 0);
+                  const nextTs = Number(parsed.updatedAt || parsed.createdAt || 0);
+                  const prevPrio = getStatusPriority(prev.status);
+                  const nextPrio = getStatusPriority(parsed.status);
+                  if (parsed.deleted || nextPrio > prevPrio || (nextPrio === prevPrio && nextTs >= prevTs)) {
+                    collapsedByRef.set(parsed.bookingRef, { ...prev, ...parsed });
+                  }
+                }
+              }
+            }
+          } catch (_) {}
+        }
+        const relayOrders = Array.from(collapsedByRef.values());
+        if (relayOrders.length > 0) {
+          mergeBookings(relayOrders);
+        }
+        return true;
+      } catch (err) {
+        console.warn('Global relay fetch warning:', err);
+        return false;
+      }
+    }
+
+    function updateOrderBadges() {
+      const myRefs = getMyOrderRefs();
+      const myOrdersCount = allBookings.filter(b => myRefs.includes(b.bookingRef)).length;
+      const navBadge = document.getElementById('nav-orders-badge');
+      const mobBadge = document.getElementById('mobile-orders-badge');
+      if (myOrdersCount > 0) {
+        navBadge.textContent = myOrdersCount;
+        navBadge.classList.remove('hidden');
+        mobBadge.textContent = myOrdersCount;
+        mobBadge.classList.remove('hidden');
+      }
+
+      const pendingCount = allBookings.filter(b => b.status === 'Pending').length;
+      const acceptedCount = allBookings.filter(b => b.status === 'Accepted' || b.status === 'Confirmed').length;
+      const completedCount = allBookings.filter(b => b.status === 'Completed').length;
+      const rejectedCount = allBookings.filter(b => b.status === 'Rejected').length;
+
+      const statAll = document.getElementById('stat-all-orders');
+      const statPending = document.getElementById('stat-pending-orders');
+      const statAccepted = document.getElementById('stat-accepted-orders');
+      const statCompleted = document.getElementById('stat-completed-orders');
+      const statRejected = document.getElementById('stat-rejected-orders');
+      if (statAll) statAll.textContent = allBookings.length;
+      if (statPending) statPending.textContent = pendingCount;
+      if (statAccepted) statAccepted.textContent = acceptedCount;
+      if (statCompleted) statCompleted.textContent = completedCount;
+      if (statRejected) statRejected.textContent = rejectedCount;
+
+      const adminDot = document.getElementById('admin-pending-dot');
+      const adminNewBadge = document.getElementById('admin-new-badge');
+      if (pendingCount > 0) {
+        adminDot.classList.remove('hidden');
+        adminNewBadge.textContent = `${pendingCount} NEW`;
+        adminNewBadge.classList.remove('hidden');
+      } else {
+        adminDot.classList.add('hidden');
+        adminNewBadge.classList.add('hidden');
+      }
+      document.getElementById('admin-bookings-count').textContent = allBookings.length;
+      const diagText = document.getElementById('admin-sync-detail-text');
+      if (diagText) {
+        diagText.textContent = `Total History: ${allBookings.length} Orders • ${pendingCount} Pending • ${acceptedCount} Accepted • ${completedCount} Completed`;
+      }
+    }
+
+    function updateCloudSyncBadge(isLive, note = '') {
+      const badge = document.getElementById('admin-cloud-sync-badge');
+      const diagText = document.getElementById('admin-sync-detail-text');
+      if (badge) {
+        if (isLive) {
+          badge.textContent = note || '● GLOBAL MULTI-DEVICE SYNC ACTIVE';
+          badge.className = 'font-mono text-[10px] px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 uppercase';
+        } else {
+          badge.textContent = note || '● SYNCING...';
+          badge.className = 'font-mono text-[10px] px-2.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-300 uppercase';
+        }
+      }
+      if (diagText) {
+        diagText.textContent = `Total Studio Orders Loaded: ${allBookings.length} (${allBookings.filter(b => b.status === 'Pending').length} Pending Approval)`;
+      }
+    }
+
+    async function initFirebase() {
+      renderAllUI();
+      updateOrderBadges();
+
+      // 1. Always initialize Global Cross-Device Relay immediately so orders from ANY customer device appear in Admin Panel
+      const relayOk = await fetchGlobalRelayOrders();
+      if (relayOk) {
+        updateCloudSyncBadge(true, '● GLOBAL CLOUD SYNC ACTIVE');
+      }
+      // Poll global relay every 10 seconds for live cross-device order arrivals & admin approvals
+      setInterval(async () => {
+        const ok = await fetchGlobalRelayOrders();
+        if (ok && !db) updateCloudSyncBadge(true, '● GLOBAL CLOUD SYNC ACTIVE');
+      }, 10000);
+
+      // 2. Also connect Firebase Firestore when available
+      try {
+        if (typeof __firebase_config === 'undefined') {
+          return;
+        }
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        onAuthStateChanged(auth, (user) => {
+          currentUser = user;
+          if (user) {
+            updateCloudSyncBadge(true, '● FIREBASE + GLOBAL SYNC ACTIVE');
+            setupRealtimeListeners();
+          }
+        });
+      } catch (err) {
+        console.error('Firebase init warning (using Global Relay + localStorage):', err);
+      }
+    }
+
+    function pubCol(name) {
+      return collection(db, 'artifacts', appId, 'public', 'data', name);
+    }
+
+    function pubDoc(colName, docId) {
+      return doc(db, 'artifacts', appId, 'public', 'data', colName, docId);
+    }
+
+    function setupRealtimeListeners() {
+      if (!db || !currentUser) return;
+
+      onSnapshot(pubDoc('vybe_settings', 'main'), (snap) => {
+        if (snap.exists()) {
+          studioSettings = { ...studioSettings, ...snap.data() };
+        }
+        applyBrandAssets();
+        renderShowreelStage();
+        renderCareersSection();
+        updateAdminCareersUI();
+      }, (err) => console.error('Settings sync error:', err));
+
+      onSnapshot(pubCol('vybe_bookings'), (snap) => {
+        const cloudList = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+        mergeBookings(cloudList);
+      }, (err) => {
+        console.error('Bookings sync error:', err);
+        updateCloudSyncBadge(false, '● SYNC RETRYING');
+      });
+
+      onSnapshot(pubCol('vybe_projects'), (snap) => {
+        allProjects = snap.docs.map(d => ({ docId: d.id, ...d.data() }))
+          .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        renderPortfolioGrid();
+        renderAdminProjects();
+      }, (err) => console.error('Projects sync error:', err));
+
+      onSnapshot(pubCol('vybe_services'), (snap) => {
+        if (!snap.empty) {
+          allServices = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+        } else {
+          allServices = [...defaultServicesList];
+        }
+        renderServices();
+        renderAdminServices();
+      }, (err) => console.error('Services sync error:', err));
+
+      onSnapshot(pubCol('vybe_jobs'), (snap) => {
+        if (!snap.empty) {
+          allJobs = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+        }
+        renderCareersSection();
+        renderAdminJobs();
+      }, (err) => console.error('Jobs sync error:', err));
+
+      onSnapshot(pubCol('vybe_applications'), (snap) => {
+        allApplications = snap.docs.map(d => ({ docId: d.id, ...d.data() }))
+          .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        renderAdminApplications();
+      }, (err) => console.error('Applications sync error:', err));
+
+      onSnapshot(pubCol('vybe_messages'), (snap) => {
+        allMessages = snap.docs.map(d => ({ docId: d.id, ...d.data() }))
+          .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        renderAdminMessages();
+      }, (err) => console.error('Messages sync error:', err));
+    }
+
+    // Listen for cross-tab storage updates so customer sees Admin acceptance immediately even across tabs
+    window.addEventListener('storage', (e) => {
+      if (e.key === LOCAL_BOOKINGS_KEY) {
+        allBookings = loadLocalBookings();
+        updateOrderBadges();
+        renderAdminBookings();
+        renderCustomerOrders();
+      }
+    });
+
+    /* -------------------- 6. WHATSAPP FULL BOOKING DETAILS FORMATTER -------------------- */
+    function buildFullWhatsAppBookingMessage(booking) {
+      const lines = [
+        `*NEW BOOKING ORDER — VYBE ADS CREATIVES*`,
+        `──────────────────────────`,
+        `*Order ID:* ${booking.bookingRef}`,
+        `*Service:* ${booking.service}`,
+        `*Customer:* ${booking.customerName}`,
+        `*Phone:* ${booking.phone}`,
+        `*Order Status:* ${booking.status}`,
+        `──────────────────────────`,
+        `*COMPLETE BOOKING DETAILS:*`
+      ];
+
+      Object.entries(booking.details || {}).forEach(([fieldLabel, fieldValue]) => {
+        const cleanVal = (fieldValue !== undefined && fieldValue !== null && String(fieldValue).trim() !== '')
+          ? String(fieldValue).trim()
+          : 'Not specified';
+        lines.push(`• *${fieldLabel}:* ${cleanVal}`);
+      });
+
+      lines.push(`──────────────────────────`);
+      lines.push(`Submitted via VYBE ADS CREATIVES Website (Rathish R)`);
+      return lines.join('\n');
+    }
+
+    function buildWhatsAppUrlForStudio(booking) {
+      const fullText = buildFullWhatsAppBookingMessage(booking);
+      return `https://wa.me/916369318538?text=${encodeURIComponent(fullText)}`;
+    }
+
+    function sanitizePhoneForWhatsApp(rawPhone) {
+      const digits = String(rawPhone || '').replace(/\D/g, '');
+      if (digits.length === 10) return '91' + digits;
+      return digits;
+    }
+
+    function buildWhatsAppAcceptanceUrlToCustomer(booking) {
+      const custDigits = sanitizePhoneForWhatsApp(booking.phone);
+      const msg = [
+        `Hello *${booking.customerName}*!`,
+        `Your booking order with *VYBE ADS CREATIVES (Rathish R)* has been *ACCEPTED & CONFIRMED*!`,
+        ``,
+        `*Order ID:* ${booking.bookingRef}`,
+        `*Service:* ${booking.service}`,
+        `*Status:* ORDER ACCEPTED`,
+        ``,
+        `Thank you for choosing VYBE ADS CREATIVES. We will coordinate with you shortly!`
+      ].join('\n');
+      return `https://wa.me/${custDigits}?text=${encodeURIComponent(msg)}`;
+    }
+
+    /* -------------------- 7. BOOKING SUBMISSION HANDLER -------------------- */
+    const bookingForm = document.getElementById('dynamic-booking-form');
+    bookingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const service = serviceSelectEl.value;
+      const fd = new FormData(bookingForm);
+      const details = {};
+      fd.forEach((val, key) => {
+        details[key] = String(val).trim();
+      });
+
+      const customerName = details['Customer Name'] || details['Contact Person'] || details['Name'] || details['Company Name'] || 'Client';
+      const phone = details['Phone Number'] || '';
+      const refId = 'VYBE-' + new Date().getFullYear() + '-' + Math.floor(1000 + Math.random() * 9000);
+
+      const bookingRecord = {
+        bookingRef: refId,
+        service,
+        customerName,
+        phone,
+        details,
+        status: 'Pending',
+        createdAt: Date.now(),
+        updatedAt: Date.now(),
+        createdAtReadable: new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' })
+      };
+
+      // 1. Save immediately in localStorage & track as this customer's order
+      allBookings.unshift(bookingRecord);
+      saveLocalBookings(allBookings);
+      addMyOrderRef(refId);
+      updateOrderBadges();
+      renderCustomerOrders();
+      renderAdminBookings();
+
+      // 2. Broadcast to Global Cross-Device Relay so Rathish R sees it in Admin Panel from ANY phone/PC
+      await publishOrderEventToGlobalRelay(bookingRecord);
+
+      // 3. Save in Firestore using deterministic bookingRef docId if connected
+      if (db && currentUser) {
+        try {
+          await setDoc(pubDoc('vybe_bookings', refId), { ...bookingRecord, docId: refId }, { merge: true });
+          bookingRecord.docId = refId;
+          saveLocalBookings(allBookings);
+        } catch (err) {
+          console.error('Firestore booking write error:', err);
+        }
+      }
+
+      playSuccessChime();
+
+      // 3. Build WhatsApp URL with ALL filled details & show receipt
+      const waUrl = buildWhatsAppUrlForStudio(bookingRecord);
+      document.getElementById('receipt-ref-id').textContent = refId;
+      document.getElementById('receipt-whatsapp-link').href = waUrl;
+
+      // Render complete detail summary inside the receipt
+      const summaryHtml = [
+        `<div><span class="text-cineOrange">SERVICE:</span> <span class="text-white">${service}</span></div>`,
+        ...Object.entries(details).map(([k, v]) => `<div><span class="text-cineOrange">${k}:</span> <span class="text-white">${v || '-'}</span></div>`)
+      ].join('');
+      document.getElementById('receipt-full-summary').innerHTML = summaryHtml;
+      document.getElementById('booking-receipt').classList.remove('hidden');
+
+      // 4. Open WhatsApp automatically with ALL filled booking details so Rathish R receives every detail immediately
+      window.open(waUrl, '_blank', 'noopener,noreferrer');
+    });
+
+    /* -------------------- 8. CUSTOMER "MY ORDERS & LIVE STATUS" RENDERING (STRICTLY READ-ONLY) -------------------- */
+    let activeOrderFilterQuery = '';
+    let activeCustomerHistoryTab = 'ALL';
+
+    function renderCustomerOrders() {
+      const container = document.getElementById('customer-orders-container');
+      if (!container) return;
+
+      const myRefs = getMyOrderRefs();
+      let baseOrders = [];
+
+      if (activeOrderFilterQuery) {
+        const q = activeOrderFilterQuery.toLowerCase().replace(/\s+/g, '');
+        baseOrders = allBookings.filter(b =>
+          (b.bookingRef && b.bookingRef.toLowerCase().includes(q)) ||
+          (b.phone && b.phone.replace(/\s+/g, '').includes(q)) ||
+          (b.customerName && b.customerName.toLowerCase().replace(/\s+/g, '').includes(q))
+        );
+      } else {
+        baseOrders = allBookings.filter(b => myRefs.includes(b.bookingRef));
+      }
+
+      const ordersToShow = baseOrders.filter(o => {
+        if (activeCustomerHistoryTab === 'ALL') return true;
+        if (activeCustomerHistoryTab === 'Accepted') return o.status === 'Accepted' || o.status === 'Confirmed';
+        return o.status === activeCustomerHistoryTab;
+      });
+
+      const historyTabsBar = baseOrders.length > 0 ? `
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-2">
+          <div class="flex flex-wrap gap-2">
+            ${['ALL', 'Pending', 'Accepted', 'Completed', 'Rejected'].map(tab => {
+              const count = tab === 'ALL' ? baseOrders.length
+                : tab === 'Accepted' ? baseOrders.filter(o => o.status === 'Accepted' || o.status === 'Confirmed').length
+                : baseOrders.filter(o => o.status === tab).length;
+              const isActive = activeCustomerHistoryTab === tab;
+              return `<button type="button" onclick="setCustomerHistoryTab('${tab}')" class="px-4 py-2 rounded-full font-mono text-xs uppercase tracking-wider transition-all ${
+                isActive ? 'bg-cineOrange text-obsidian font-bold' : 'bg-surface border border-white/10 text-cineSilver hover:text-white'
+              }">${tab === 'ALL' ? 'All Order History' : tab} (${count})</button>`;
+            }).join('')}
+          </div>
+          <span class="font-mono text-[11px] text-cineSilver">Showing ${ordersToShow.length} of ${baseOrders.length} orders</span>
+        </div>
+      ` : '';
+
+      if (ordersToShow.length === 0) {
+        container.innerHTML = historyTabsBar + `
+          <div class="p-10 sm:p-14 rounded-3xl bg-surface border border-dashed border-white/15 text-center">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-cineOrange/10 border border-cineOrange/30 flex items-center justify-center text-cineOrange">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white uppercase mb-2">
+              ${activeOrderFilterQuery ? 'No Matching Orders Found' : baseOrders.length > 0 ? `No ${activeCustomerHistoryTab} Orders` : 'No Orders Placed Yet'}
+            </h3>
+            <p class="text-sm text-cineSilver max-w-md mx-auto mb-6">
+              ${activeOrderFilterQuery
+                ? `No order matched "${activeOrderFilterQuery}". Check your Phone Number or Booking ID (e.g., VYBE-2026-XXXX).`
+                : 'Once you book any service above, your complete order history and live approval status from Rathish R will appear right here.'}
+            </p>
+            <a href="#booking" class="inline-block px-7 py-3.5 rounded-full bg-cineOrange text-obsidian font-bold text-xs uppercase tracking-widest">
+              BOOK A SERVICE NOW
+            </a>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = historyTabsBar + ordersToShow.map(order => {
+        const isAccepted = order.status === 'Accepted' || order.status === 'Confirmed';
+        const isCompleted = order.status === 'Completed';
+        const isRejected = order.status === 'Rejected';
+
+        const statusBadge = isAccepted
+          ? `<span class="px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400 text-emerald-300 font-mono text-xs font-extrabold uppercase tracking-wider flex items-center gap-2">
+               <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+               ORDER ACCEPTED BY RATHISH R
+             </span>`
+          : isCompleted
+          ? `<span class="px-4 py-1.5 rounded-full bg-sky-500/20 border border-sky-400 text-sky-300 font-mono text-xs font-bold uppercase">
+               PROJECT COMPLETED
+             </span>`
+          : isRejected
+          ? `<span class="px-4 py-1.5 rounded-full bg-red-500/20 border border-red-400 text-red-300 font-mono text-xs font-bold uppercase">
+               DECLINED / UNAVAILABLE
+             </span>`
+          : `<span class="px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 font-mono text-xs font-bold uppercase flex items-center gap-2">
+               <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+               PENDING ADMIN APPROVAL — Awaiting confirmation from Rathish R
+             </span>`;
+
+        const acceptanceBanner = isAccepted
+          ? `<div class="p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 flex flex-wrap items-center justify-between gap-3">
+               <div class="flex items-center gap-3">
+                 <div class="w-9 h-9 rounded-full bg-emerald-500 text-obsidian flex items-center justify-center font-bold shrink-0">✓</div>
+                 <div>
+                   <p class="font-display font-bold text-emerald-300 text-sm sm:text-base">ORDER ACCEPTED BY RATHISH R (VYBE ADS CREATIVES)</p>
+                   <p class="text-xs text-emerald-200/80">Your booking (${order.bookingRef}) was accepted${order.acceptedAtReadable ? ` on ${order.acceptedAtReadable}` : ''}. We will coordinate with you shortly!</p>
+                 </div>
+               </div>
+               <a href="${buildWhatsAppUrlForStudio(order)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian font-bold text-xs uppercase tracking-wider">
+                 Chat on WhatsApp
+               </a>
+             </div>`
+          : isCompleted
+          ? `<div class="p-3.5 rounded-2xl bg-sky-500/10 border border-sky-500/30 text-xs text-sky-200">
+               <strong>Project Completed:</strong> Thank you for working with VYBE ADS CREATIVES (Rathish R)!
+             </div>`
+          : isRejected
+          ? `<div class="p-3.5 rounded-2xl bg-red-500/10 border border-red-500/30 text-xs text-red-200">
+               <strong>Slot Unavailable / Declined:</strong> Please contact +91 6369318538 on WhatsApp to reschedule.
+             </div>`
+          : `<div class="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/25 flex flex-wrap items-center justify-between gap-2 text-xs text-amber-200/90">
+               <span>Your request is currently awaiting review &amp; approval from <strong>Rathish R</strong>. Status updates automatically once approved.</span>
+             </div>`;
+
+        const detailCards = Object.entries(order.details || {}).map(([key, val]) => `
+          <div class="p-3 rounded-xl bg-obsidian border border-white/5">
+            <span class="block font-mono text-[10px] uppercase tracking-wider text-cineSilver">${key}</span>
+            <span class="text-xs sm:text-sm text-white font-medium break-words">${val || '-'}</span>
+          </div>
+        `).join('');
+
+        return `
+          <div class="p-6 sm:p-8 rounded-3xl bg-surface border ${isAccepted ? 'border-emerald-500/50 shadow-[0_0_40px_rgba(16,185,129,0.12)]' : 'border-white/15'} space-y-5">
+            <div class="flex flex-wrap items-start justify-between gap-4 pb-4 border-b border-white/10">
+              <div>
+                <div class="flex flex-wrap items-center gap-2.5 mb-1">
+                  <span class="font-mono text-xs text-cineOrange font-bold">${order.bookingRef}</span>
+                  ${order.createdAtReadable ? `<span class="font-mono text-[11px] text-cineSilver">• Booked: ${order.createdAtReadable}</span>` : ''}
+                </div>
+                <h3 class="font-display font-extrabold text-xl sm:text-2xl text-white">${order.service}</h3>
+                <p class="text-xs text-cineSilver mt-0.5">Client: <strong class="text-white">${order.customerName}</strong> • Phone: <strong class="text-white">${order.phone}</strong></p>
+              </div>
+              <div class="flex flex-col sm:items-end gap-2">
+                ${statusBadge}
+                <a href="${buildWhatsAppUrlForStudio(order)}" target="_blank" rel="noopener noreferrer" class="font-mono text-[11px] text-emerald-400 hover:underline">
+                  Resend Full Details via WhatsApp →
+                </a>
+              </div>
+            </div>
+
+            ${acceptanceBanner}
+
+            <div>
+              <span class="block font-mono text-[11px] uppercase tracking-widest text-cineOrange mb-3">SUBMITTED BOOKING DETAILS</span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                ${detailCards}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.setCustomerHistoryTab = function(tab) {
+      activeCustomerHistoryTab = tab;
+      playTone(540, 0.04);
+      renderCustomerOrders();
+    };
+
+    /* Customer Order Lookup & Filter Form */
+    document.getElementById('status-tracker-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      playTone(620, 0.05);
+      activeOrderFilterQuery = document.getElementById('tracker-query').value.trim();
+      const clearBtn = document.getElementById('clear-tracker-btn');
+      if (activeOrderFilterQuery) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+      renderCustomerOrders();
+    });
+
+    document.getElementById('clear-tracker-btn').addEventListener('click', () => {
+      activeOrderFilterQuery = '';
+      document.getElementById('tracker-query').value = '';
+      document.getElementById('clear-tracker-btn').classList.add('hidden');
+      renderCustomerOrders();
+    });
+
+    /* -------------------- 9. PUBLIC PORTFOLIO, SERVICES, BRAND ASSETS & LIGHTBOX -------------------- */
+    function renderAllUI() {
+      applyBrandAssets();
+      renderServices();
+      renderPortfolioGrid();
+      renderShowreelStage();
+      renderCustomerOrders();
+      renderCareersSection();
+    }
+
+    function applyBrandAssets() {
+      if (studioSettings.logoDataUrl) {
+        const imgTag = `<img src="${studioSettings.logoDataUrl}" alt="VYBE ADS CREATIVES Original Logo" class="w-full h-full object-contain p-1" />`;
+        document.getElementById('nav-logo-container').innerHTML = imgTag;
+        document.getElementById('hero-badge-logo').innerHTML = imgTag;
+        const heroShowcase = document.getElementById('hero-showcase-logo');
+        if (heroShowcase) heroShowcase.innerHTML = imgTag;
+      }
+      if (studioSettings.portraitDataUrl) {
+        document.getElementById('hero-portrait-frame').innerHTML = `
+          <img src="${studioSettings.portraitDataUrl}" alt="Rathish R - Founder & Creative Director" class="w-full h-full object-cover object-top" />
+        `;
+      }
+    }
+
+    function renderServices() {
+      const grid = document.getElementById('services-grid');
+      if (!grid) return;
+      const activeServices = allServices.filter(s => s.enabled !== false);
+      const bookBtnLabel = translations[currentLang]?.book_now || 'BOOK NOW';
+
+      grid.innerHTML = activeServices.map((srv, idx) => {
+        const displayTitle = (currentLang === 'ta' && srv.taName) ? srv.taName : srv.name;
+        return `
+          <div class="p-6 sm:p-7 rounded-3xl bg-surface border border-white/10 hover:border-cineOrange/60 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-xl">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="font-mono text-xs text-cineOrange">${String(idx + 1).padStart(2, '0')}</span>
+                <span class="w-2 h-2 rounded-full bg-cineOrange/60"></span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-white mb-2.5">${displayTitle}</h3>
+              <p class="text-sm text-cineSilver leading-relaxed mb-6">${srv.description}</p>
+            </div>
+            <button
+              type="button"
+              onclick="openServiceBooking('${srv.name.replace(/'/g, "\\'")}')"
+              class="w-full py-3.5 rounded-full bg-white/5 hover:bg-cineOrange text-white hover:text-obsidian border border-white/15 hover:border-cineOrange font-bold text-xs uppercase tracking-[0.18em] transition-all sfx-click"
+            >
+              ${bookBtnLabel}
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    let activePortfolioCategory = 'ALL';
+    function renderPortfolioGrid() {
+      const grid = document.getElementById('portfolio-grid');
+      if (!grid) return;
+      const filtered = activePortfolioCategory === 'ALL'
+        ? allProjects
+        : allProjects.filter(p => p.category === activePortfolioCategory);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-12 sm:p-16 rounded-3xl bg-surface border border-dashed border-white/15 text-center">
+            <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-cineOrange/10 border border-cineOrange/30 flex items-center justify-center text-cineOrange">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white uppercase mb-2">Studio Archive Ready</h3>
+            <p class="text-sm text-cineSilver max-w-md mx-auto leading-relaxed">
+              No projects uploaded in <span class="text-cineOrange font-mono">${activePortfolioCategory}</span> yet. Only authentic VYBE ADS CREATIVES videos and photographs uploaded via the Admin Dashboard appear here.
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(proj => `
+        <article onclick="openProjectLightbox('${proj.docId}')" class="group rounded-3xl overflow-hidden bg-surface border border-white/10 hover:border-cineOrange/60 cursor-pointer transition-all shadow-xl">
+          <div class="relative aspect-video bg-black overflow-hidden flex items-center justify-center">
+            ${proj.mediaType === 'image' && proj.mediaUrl
+              ? `<img src="${proj.mediaUrl}" alt="${proj.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />`
+              : `<div class="w-full h-full bg-gradient-to-br from-charcoal to-obsidian flex flex-col items-center justify-center p-6 text-center">
+                  <div class="w-14 h-14 rounded-full bg-cineOrange text-obsidian flex items-center justify-center mb-3 shadow-lg group-hover:scale-110 transition-transform">
+                    <svg class="w-6 h-6 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-widest text-cineSilver">Watch Video Preview</span>
+                </div>`
+            }
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-obsidian/85 border border-white/15 font-mono text-[10px] text-cineOrange uppercase">
+              ${proj.category}
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-lg text-white group-hover:text-cineOrange transition-colors mb-1.5">${proj.title}</h3>
+            <p class="text-xs text-cineSilver line-clamp-2 leading-relaxed">${proj.description}</p>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.port-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        playTone(540, 0.04);
+        document.querySelectorAll('.port-filter-btn').forEach(b => {
+          b.className = 'port-filter-btn px-3.5 py-2 rounded-full bg-surface border border-white/10 text-cineSilver hover:text-white font-mono text-[11px] uppercase tracking-wider';
+        });
+        btn.className = 'port-filter-btn px-3.5 py-2 rounded-full bg-cineOrange text-obsidian font-mono text-[11px] font-bold uppercase tracking-wider';
+        activePortfolioCategory = btn.getAttribute('data-cat');
+        renderPortfolioGrid();
+      });
+    });
+
+    function getEmbedHtml(url) {
+      if (!url) return '';
+      if (url.includes('youtube.com/watch?v=')) {
+        const id = url.split('v=')[1].split('&')[0];
+        return `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${id}?rel=0" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+      }
+      if (url.includes('youtu.be/')) {
+        const id = url.split('youtu.be/')[1].split('?')[0];
+        return `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${id}?rel=0" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+      }
+      return `<video controls playsinline class="w-full h-full object-contain bg-black"><source src="${url}" type="video/mp4" /></video>`;
+    }
+
+    window.openProjectLightbox = function(docId) {
+      const proj = allProjects.find(p => p.docId === docId);
+      if (!proj) return;
+      playTone(680, 0.05);
+      document.getElementById('lb-category').textContent = proj.category;
+      document.getElementById('lb-title').textContent = proj.title;
+      document.getElementById('lb-desc').textContent = proj.description;
+      const stage = document.getElementById('lb-stage');
+      if (proj.mediaType === 'image') {
+        stage.innerHTML = `<img src="${proj.mediaUrl}" alt="${proj.title}" class="w-full h-full object-contain" />`;
+      } else {
+        stage.innerHTML = getEmbedHtml(proj.mediaUrl);
+      }
+      const lb = document.getElementById('media-lightbox');
+      lb.classList.remove('hidden');
+      lb.classList.add('flex');
+    };
+
+    window.closeLightbox = function() {
+      const lb = document.getElementById('media-lightbox');
+      lb.classList.add('hidden');
+      lb.classList.remove('flex');
+      document.getElementById('lb-stage').innerHTML = '';
+    };
+
+    function renderShowreelStage() {
+      const stage = document.getElementById('showreel-stage');
+      if (studioSettings.showreelUrl) {
+        stage.innerHTML = `<div class="aspect-video w-full">${getEmbedHtml(studioSettings.showreelUrl)}</div>`;
+      } else {
+        stage.innerHTML = `
+          <div class="aspect-video w-full flex flex-col items-center justify-center p-8 text-center bg-gradient-to-b from-surface to-obsidian">
+            <div class="w-20 h-20 rounded-full bg-cineOrange/15 border border-cineOrange/40 flex items-center justify-center text-cineOrange mb-5">
+              <svg class="w-9 h-9 fill-current ml-1" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-white uppercase mb-2">VYBE ADS CREATIVES — OFFICIAL SHOWREEL</h3>
+            <p class="text-sm text-cineSilver max-w-md">
+              Awaiting official master showreel upload from Admin Dashboard.
+            </p>
+          </div>
+        `;
+      }
+    }
+
+    function renderCareersSection() {
+      const area = document.getElementById('careers-content-area');
+      if (!studioSettings.careersEnabled) {
+        area.innerHTML = `
+          <div class="p-10 sm:p-14 rounded-3xl bg-surface border border-white/10 text-center max-w-3xl mx-auto">
+            <span class="px-3.5 py-1 rounded-full bg-white/5 border border-white/10 font-mono text-xs text-cineSilver uppercase tracking-widest">
+              RECRUITMENT STATUS: CLOSED
+            </span>
+            <h3 class="font-display font-bold text-2xl text-white mt-4 mb-2">
+              ${currentLang === 'ta' ? 'தற்போது காலிப்பணியிடங்கள் இல்லை' : 'There are currently no open vacancies'}
+            </h3>
+            <p class="text-sm text-cineSilver">
+              ${currentLang === 'ta'
+                ? 'VYBE ADS CREATIVES நிறுவனத்தில் தற்போது வேலைவாய்ப்புகள் இல்லை. எதிர்கால அறிவிப்புகளுக்கு மீண்டும் சரிபார்க்கவும்.'
+                : 'Thank you for your interest in VYBE ADS CREATIVES. Please check back later when new creative positions open.'}
+            </p>
+          </div>
+        `;
+        return;
+      }
+
+      area.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-5 space-y-4">
+            <h3 class="font-display font-bold text-xl text-white uppercase">Open Positions</h3>
+            ${allJobs.map(j => `
+              <div class="p-5 rounded-2xl bg-surface border border-white/10 flex items-center justify-between">
+                <div>
+                  <h4 class="font-display font-bold text-white text-base">${j.title}</h4>
+                  <p class="font-mono text-xs text-cineOrange mt-0.5">${j.type}</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-[10px] uppercase">OPEN</span>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="career-application-form" class="p-7 sm:p-9 rounded-3xl bg-surface border border-white/15 space-y-4">
+              <h3 class="font-display font-bold text-xl text-white uppercase">Submit Job Application</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Applicant Name *</label>
+                  <input type="text" name="applicantName" required class="vybe-input" />
+                </div>
+                <div>
+                  <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Phone Number *</label>
+                  <input type="tel" name="applicantPhone" required class="vybe-input" />
+                </div>
+                <div>
+                  <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Email Address *</label>
+                  <input type="email" name="applicantEmail" required class="vybe-input" />
+                </div>
+                <div>
+                  <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Position Applying For *</label>
+                  <select name="applicantPosition" class="vybe-input">
+                    ${allJobs.map(j => `<option value="${j.title}">${j.title}</option>`).join('')}
+                  </select>
+                </div>
+                <div>
+                  <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Experience (Years) *</label>
+                  <input type="text" name="applicantExp" required placeholder="e.g. 2 Years" class="vybe-input" />
+                </div>
+                <div>
+                  <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Portfolio / Showreel Link</label>
+                  <input type="url" name="applicantPortfolio" placeholder="https://..." class="vybe-input" />
+                </div>
+              </div>
+              <div>
+                <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Resume Link (Google Drive / PDF URL)</label>
+                <input type="text" name="applicantResume" placeholder="Paste shareable resume link" class="vybe-input" />
+              </div>
+              <div>
+                <label class="block font-mono text-[11px] uppercase text-cineSilver mb-1.5">Message / Cover Note</label>
+                <textarea name="applicantMessage" rows="3" class="vybe-input resize-none"></textarea>
+              </div>
+              <button type="submit" class="w-full py-4 rounded-full bg-cineOrange text-obsidian font-extrabold text-xs uppercase tracking-[0.2em] sfx-click">
+                SUBMIT APPLICATION
+              </button>
+              <div id="career-success-msg" class="hidden p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm">
+                Application submitted to VYBE ADS CREATIVES! Our team will review your portfolio.
+              </div>
+            </form>
+          </div>
+        </div>
+      `;
+
+      const appForm = document.getElementById('career-application-form');
+      if (appForm) {
+        appForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fd = new FormData(appForm);
+          const payload = Object.fromEntries(fd.entries());
+          payload.createdAt = Date.now();
+          if (db && currentUser) {
+            await addDoc(pubCol('vybe_applications'), payload);
+          }
+          playSuccessChime();
+          appForm.reset();
+          document.getElementById('career-success-msg').classList.remove('hidden');
+        });
+      }
+    }
+
+    /* General Contact Form */
+    document.getElementById('general-contact-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const msgData = Object.fromEntries(fd.entries());
+      msgData.createdAt = Date.now();
+      if (db && currentUser) {
+        await addDoc(pubCol('vybe_messages'), msgData);
+      }
+      playSuccessChime();
+      e.target.reset();
+      document.getElementById('contact-success-banner').classList.remove('hidden');
+    });
+
+    /* -------------------- 10. SECURE ADMIN DASHBOARD LOGIC (EXCLUSIVE RATHISH R APPROVAL) -------------------- */
+    const adminModal = document.getElementById('admin-modal');
+    const adminLoginView = document.getElementById('admin-login-view');
+    const adminWorkspaceView = document.getElementById('admin-workspace-view');
+    // Strictly in-memory session state: never persists auto-login across reloads or visitor sessions
+    let isAdminAuthenticated = false;
+
+    function updateAdminGateUI() {
+      if (isAdminAuthenticated) {
+        adminLoginView.classList.add('hidden');
+        adminWorkspaceView.classList.remove('hidden');
+        document.getElementById('admin-auth-badge').classList.remove('hidden');
+        document.getElementById('admin-logout-btn').classList.remove('hidden');
+        document.getElementById('admin-cloud-sync-badge').classList.remove('hidden');
+        renderAdminBookings();
+      } else {
+        adminLoginView.classList.remove('hidden');
+        adminWorkspaceView.classList.add('hidden');
+        document.getElementById('admin-auth-badge').classList.add('hidden');
+        document.getElementById('admin-logout-btn').classList.add('hidden');
+        document.getElementById('admin-cloud-sync-badge').classList.add('hidden');
+        document.getElementById('admin-passcode-input').value = '';
+        // Clear admin workspace DOM when locked so no admin controls exist in the DOM for clients
+        const listEl = document.getElementById('admin-bookings-list');
+        if (listEl) listEl.innerHTML = '';
+      }
+    }
+
+    document.getElementById('open-admin-btn').addEventListener('click', () => {
+      updateAdminGateUI();
+      adminModal.classList.remove('hidden');
+      adminModal.classList.add('flex');
+    });
+
+    document.getElementById('close-admin-btn').addEventListener('click', () => {
+      adminModal.classList.add('hidden');
+      adminModal.classList.remove('flex');
+    });
+
+    document.getElementById('admin-login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('admin-email-input').value.trim().toLowerCase();
+      const pass = document.getElementById('admin-passcode-input').value.trim();
+      const errBox = document.getElementById('admin-login-error');
+
+      if (email === 'rathishrphotography2810@gmail.com' && pass === 'VYBEADS2021') {
+        isAdminAuthenticated = true;
+        errBox.classList.add('hidden');
+        document.getElementById('admin-passcode-input').value = '';
+        playSuccessChime();
+        updateAdminGateUI();
+      } else {
+        errBox.textContent = 'Invalid Admin Email or Password.';
+        errBox.classList.remove('hidden');
+      }
+    });
+
+    document.getElementById('admin-logout-btn').addEventListener('click', () => {
+      isAdminAuthenticated = false;
+      updateAdminGateUI();
+    });
+
+    document.querySelectorAll('.admin-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!isAdminAuthenticated) return;
+        document.querySelectorAll('.admin-tab-btn').forEach(b => {
+          b.className = 'admin-tab-btn px-4 py-2 rounded-xl bg-obsidian text-cineSilver hover:text-white font-mono text-xs uppercase';
+        });
+        btn.className = 'admin-tab-btn px-4 py-2 rounded-xl bg-cineOrange text-obsidian font-mono text-xs font-bold uppercase';
+        const target = btn.getAttribute('data-tab');
+        document.querySelectorAll('.admin-tab-panel').forEach(p => p.classList.add('hidden'));
+        document.getElementById(target).classList.remove('hidden');
+      });
+    });
+
+    /* Render Admin Bookings (Guarded by isAdminAuthenticated) */
+    function renderAdminBookings() {
+      const container = document.getElementById('admin-bookings-list');
+      if (!container) return;
+      if (!isAdminAuthenticated) {
+        container.innerHTML = '';
+        return;
+      }
+
+      const searchQ = (document.getElementById('admin-booking-search')?.value || '').toLowerCase();
+      const statusFilter = document.getElementById('admin-booking-status-filter')?.value || 'ALL';
+
+      const list = allBookings.filter(b => {
+        const isAcc = b.status === 'Accepted' || b.status === 'Confirmed';
+        const matchStatus =
+          statusFilter === 'ALL' ||
+          (statusFilter === 'Accepted' ? isAcc : b.status === statusFilter);
+        const matchSearch = !searchQ ||
+          (b.customerName || '').toLowerCase().includes(searchQ) ||
+          (b.phone || '').toLowerCase().includes(searchQ) ||
+          (b.bookingRef || '').toLowerCase().includes(searchQ) ||
+          (b.service || '').toLowerCase().includes(searchQ);
+        return matchStatus && matchSearch;
+      });
+
+      if (list.length === 0) {
+        container.innerHTML = `<p class="text-sm text-cineSilver p-6 rounded-2xl bg-surface border border-white/10 text-center">No customer booking orders found.</p>`;
+        return;
+      }
+
+      container.innerHTML = list.map(b => {
+        const isAccepted = b.status === 'Accepted' || b.status === 'Confirmed';
+        const detailBoxes = Object.entries(b.details || {})
+          .map(([k, v]) => `
+            <div class="p-2.5 rounded-xl bg-obsidian border border-white/5">
+              <span class="block font-mono text-[10px] text-cineSilver uppercase">${k}</span>
+              <span class="text-xs text-white font-medium break-words">${v || '-'}</span>
+            </div>
+          `).join('');
+
+        return `
+          <div class="p-5 rounded-2xl bg-surface border ${isAccepted ? 'border-emerald-500/40' : 'border-amber-500/40'} space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-xs text-cineOrange font-bold">${b.bookingRef}</span>
+                  <span class="px-2.5 py-0.5 rounded-full font-mono text-[10px] font-bold uppercase ${
+                    isAccepted ? 'bg-emerald-500/20 text-emerald-300' :
+                    b.status === 'Rejected' ? 'bg-red-500/20 text-red-300' :
+                    b.status === 'Completed' ? 'bg-sky-500/20 text-sky-300' :
+                    'bg-amber-500/20 text-amber-300'
+                  }">${isAccepted ? '✓ ORDER ACCEPTED' : b.status}</span>
+                  ${b.acceptedAtReadable && isAccepted ? `<span class="font-mono text-[10px] text-emerald-300/80">Accepted: ${b.acceptedAtReadable}</span>` : ''}
+                </div>
+                <h4 class="font-display font-bold text-lg text-white mt-1">${b.service} — ${b.customerName}</h4>
+                <p class="font-mono text-xs text-cineSilver">Phone: <strong class="text-white">${b.phone}</strong> ${b.createdAtReadable ? `• Submitted: ${b.createdAtReadable}` : ''}</p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                ${!isAccepted ? `
+                  <button type="button" onclick="acceptCustomerOrder('${b.bookingRef}')" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian font-extrabold text-xs uppercase tracking-wider shadow-lg transition-all">
+                    ✓ ACCEPT ORDER
+                  </button>
+                ` : `
+                  <a href="${buildWhatsAppAcceptanceUrlToCustomer(b)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-obsidian font-mono text-xs font-extrabold uppercase transition-all">
+                    Send Acceptance on WhatsApp
+                  </a>
+                `}
+
+                <button type="button" onclick="updateBookingStatusByRef('${b.bookingRef}', 'Completed')" class="px-3 py-2 rounded-xl bg-sky-500/15 hover:bg-sky-500 text-sky-300 hover:text-obsidian font-mono text-xs font-bold uppercase transition-colors">
+                  ★ COMPLETED
+                </button>
+
+                <button type="button" onclick="updateBookingStatusByRef('${b.bookingRef}', 'Rejected')" class="px-3 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500 text-amber-300 hover:text-obsidian font-mono text-xs font-bold uppercase transition-colors">
+                  ✕ REJECT
+                </button>
+
+                <button type="button" onclick="deleteBookingByRef('${b.bookingRef}')" class="px-3 py-2 rounded-xl bg-red-500/15 hover:bg-red-500 text-red-300 hover:text-white font-mono text-xs uppercase transition-colors">
+                  Delete
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+              ${detailBoxes}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('admin-booking-search').addEventListener('input', renderAdminBookings);
+    document.getElementById('admin-booking-status-filter').addEventListener('change', (e) => {
+      syncAdminSubtabHighlight(e.target.value);
+      renderAdminBookings();
+    });
+
+    function syncAdminSubtabHighlight(statusVal) {
+      document.querySelectorAll('.admin-subtab-btn').forEach(btn => {
+        const sub = btn.getAttribute('data-order-subtab');
+        if (sub === statusVal) {
+          btn.className = 'admin-subtab-btn p-3 rounded-2xl bg-cineOrange text-obsidian font-mono text-left transition-all';
+        } else {
+          btn.className = 'admin-subtab-btn p-3 rounded-2xl bg-surface border border-white/10 text-white font-mono text-left hover:border-cineOrange transition-all';
+        }
+      });
+    }
+
+    document.querySelectorAll('.admin-subtab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const sub = btn.getAttribute('data-order-subtab');
+        const filterSel = document.getElementById('admin-booking-status-filter');
+        if (filterSel) filterSel.value = sub;
+        syncAdminSubtabHighlight(sub);
+        playTone(540, 0.04);
+        renderAdminBookings();
+      });
+    });
+
+    document.getElementById('admin-refresh-orders-btn').addEventListener('click', async () => {
+      if (!isAdminAuthenticated) return;
+      playTone(680, 0.05);
+      await fetchGlobalRelayOrders();
+      if (db && currentUser) {
+        try {
+          const snap = await getDocs(pubCol('vybe_bookings'));
+          const cloudList = snap.docs.map(d => ({ docId: d.id, ...d.data() }));
+          mergeBookings(cloudList);
+          updateCloudSyncBadge(true, '● FIREBASE + GLOBAL SYNC ACTIVE');
+        } catch (err) {
+          console.error('Manual refresh error:', err);
+        }
+      } else {
+        updateCloudSyncBadge(true, '● GLOBAL CLOUD SYNC ACTIVE');
+      }
+    });
+
+    window.acceptCustomerOrder = async function(bookingRef) {
+      if (!isAdminAuthenticated) return;
+      await window.updateBookingStatusByRef(bookingRef, 'Accepted');
+    };
+
+    window.updateBookingStatusByRef = async function(bookingRef, newStatus) {
+      if (!isAdminAuthenticated) return;
+      const target = allBookings.find(b => b.bookingRef === bookingRef);
+      if (!target) return;
+
+      const nowTs = Date.now() + 5000; // Forward-biased monotonic timestamp so Admin updates always supersede older client submission timestamps
+      const readableNow = new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' });
+
+      target.status = newStatus;
+      target.updatedAt = nowTs;
+      target.adminOverride = true;
+      if (newStatus === 'Accepted' || newStatus === 'Confirmed') {
+        target.acceptedAtReadable = readableNow;
+      }
+
+      // Persist authoritative decision locally so background polling can NEVER revert it back to Pending
+      saveAdminDecision(bookingRef, {
+        status: newStatus,
+        updatedAt: nowTs,
+        adminOverride: true,
+        acceptedAtReadable: target.acceptedAtReadable || ''
+      });
+
+      saveLocalBookings(allBookings);
+      updateOrderBadges();
+      renderAdminBookings();
+      renderCustomerOrders();
+      playSuccessChime();
+
+      // Broadcast updated status globally so the customer sees "ORDER ACCEPTED BY RATHISH R" on their device!
+      await publishOrderEventToGlobalRelay({ ...target });
+
+      if (db && currentUser) {
+        try {
+          const docKey = target.docId || bookingRef;
+          await setDoc(pubDoc('vybe_bookings', docKey), { ...target, docId: docKey }, { merge: true });
+        } catch (err) {
+          console.error('Firestore status update error:', err);
+        }
+      }
+    };
+
+    window.deleteBookingByRef = async function(bookingRef) {
+      if (!isAdminAuthenticated) return;
+      const target = allBookings.find(b => b.bookingRef === bookingRef);
+      const delTs = Date.now() + 5000;
+      saveAdminDecision(bookingRef, { deleted: true, status: 'Deleted', updatedAt: delTs, adminOverride: true });
+
+      allBookings = allBookings.filter(b => b.bookingRef !== bookingRef);
+      saveLocalBookings(allBookings);
+      updateOrderBadges();
+      renderAdminBookings();
+      renderCustomerOrders();
+
+      if (target) {
+        await publishOrderEventToGlobalRelay({ ...target, deleted: true, updatedAt: delTs, adminOverride: true });
+      }
+
+      if (db && currentUser) {
+        try {
+          const docKey = (target && target.docId) || bookingRef;
+          await deleteDoc(pubDoc('vybe_bookings', docKey));
+        } catch (err) {
+          console.error('Firestore delete error:', err);
+        }
+      }
+    };
+
+    /* Admin Showreel & Portfolio Management */
+    document.getElementById('admin-showreel-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const url = document.getElementById('admin-showreel-url').value.trim();
+      studioSettings.showreelUrl = url;
+      renderShowreelStage();
+      if (db && currentUser) {
+        await setDoc(pubDoc('vybe_settings', 'main'), { showreelUrl: url }, { merge: true });
+      }
+      playSuccessChime();
+    });
+
+    function readFileAsDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    document.getElementById('admin-add-project-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const title = document.getElementById('proj-title').value.trim();
+      const category = document.getElementById('proj-category').value;
+      const mediaType = document.getElementById('proj-media-type').value;
+      let mediaUrl = document.getElementById('proj-media-url').value.trim();
+      const description = document.getElementById('proj-desc').value.trim();
+      const fileInput = document.getElementById('proj-file-input');
+
+      if (fileInput.files && fileInput.files[0]) {
+        mediaUrl = await readFileAsDataUrl(fileInput.files[0]);
+      }
+
+      if (db && currentUser) {
+        await addDoc(pubCol('vybe_projects'), {
+          title,
+          category,
+          mediaType,
+          mediaUrl,
+          description,
+          createdAt: Date.now()
+        });
+        e.target.reset();
+        playSuccessChime();
+      }
+    });
+
+    function renderAdminProjects() {
+      const box = document.getElementById('admin-projects-list');
+      box.innerHTML = allProjects.map(p => `
+        <div class="p-4 rounded-2xl bg-surface border border-white/10 flex items-center justify-between gap-3">
+          <div>
+            <span class="font-mono text-[10px] text-cineOrange uppercase">${p.category}</span>
+            <h5 class="font-display font-bold text-sm text-white">${p.title}</h5>
+          </div>
+          <button onclick="deleteProject('${p.docId}')" class="px-3 py-1.5 rounded-xl bg-red-500/15 text-red-300 font-mono text-xs">Delete</button>
+        </div>
+      `).join('');
+    }
+
+    window.deleteProject = async function(docId) {
+      if (db && currentUser) await deleteDoc(pubDoc('vybe_projects', docId));
+    };
+
+    /* Admin Services Management */
+    document.getElementById('admin-add-service-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('new-service-name').value.trim();
+      const description = document.getElementById('new-service-desc').value.trim();
+      if (db && currentUser) {
+        if (allServices.every(s => !s.docId)) {
+          for (const def of defaultServicesList) {
+            await addDoc(pubCol('vybe_services'), { name: def.name, taName: def.taName || '', description: def.description, enabled: true });
+          }
+        }
+        await addDoc(pubCol('vybe_services'), { name, description, enabled: true });
+        e.target.reset();
+        playSuccessChime();
+      }
+    });
+
+    function renderAdminServices() {
+      const box = document.getElementById('admin-services-list');
+      box.innerHTML = allServices.map(s => `
+        <div class="p-4 rounded-2xl bg-surface border border-white/10 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h5 class="font-display font-bold text-sm text-white">${s.name}</h5>
+            <p class="text-xs text-cineSilver">${s.description}</p>
+          </div>
+          <div class="flex items-center gap-2">
+            ${s.docId ? `
+              <button onclick="toggleServiceEnabled('${s.docId}', ${s.enabled === false})" class="px-3 py-1.5 rounded-xl ${s.enabled === false ? 'bg-white/10 text-cineSilver' : 'bg-emerald-500/20 text-emerald-300'} font-mono text-xs">
+                ${s.enabled === false ? 'DISABLED' : 'ENABLED'}
+              </button>
+              <button onclick="deleteService('${s.docId}')" class="px-3 py-1.5 rounded-xl bg-red-500/15 text-red-300 font-mono text-xs">Delete</button>
+            ` : `<span class="font-mono text-[10px] text-cineSilver">Core Service</span>`}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    window.toggleServiceEnabled = async function(docId, nextState) {
+      if (db && currentUser) await updateDoc(pubDoc('vybe_services', docId), { enabled: nextState });
+    };
+    window.deleteService = async function(docId) {
+      if (db && currentUser) await deleteDoc(pubDoc('vybe_services', docId));
+    };
+
+    /* Admin Careers Control */
+    function updateAdminCareersUI() {
+      const btn = document.getElementById('admin-careers-master-btn');
+      if (!btn) return;
+      if (studioSettings.careersEnabled) {
+        btn.textContent = 'CAREERS: ON (PUBLIC)';
+        btn.className = 'px-6 py-3 rounded-full bg-emerald-500 text-obsidian font-mono text-xs font-bold uppercase tracking-wider';
+      } else {
+        btn.textContent = 'CAREERS: OFF (HIDDEN)';
+        btn.className = 'px-6 py-3 rounded-full bg-white/10 text-cineSilver font-mono text-xs font-bold uppercase tracking-wider';
+      }
+    }
+
+    document.getElementById('admin-careers-master-btn').addEventListener('click', async () => {
+      const next = !studioSettings.careersEnabled;
+      studioSettings.careersEnabled = next;
+      updateAdminCareersUI();
+      renderCareersSection();
+      if (db && currentUser) {
+        await setDoc(pubDoc('vybe_settings', 'main'), { careersEnabled: next }, { merge: true });
+      }
+    });
+
+    document.getElementById('admin-add-job-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const title = document.getElementById('job-role-title').value.trim();
+      const type = document.getElementById('job-role-type').value.trim();
+      if (db && currentUser) {
+        await addDoc(pubCol('vybe_jobs'), { title, type });
+        e.target.reset();
+        playSuccessChime();
+      }
+    });
+
+    function renderAdminJobs() {
+      const box = document.getElementById('admin-jobs-list');
+      box.innerHTML = allJobs.map(j => `
+        <div class="p-3.5 rounded-xl bg-surface border border-white/10 flex items-center justify-between">
+          <span class="text-xs text-white font-semibold">${j.title} <span class="text-cineOrange font-mono">(${j.type})</span></span>
+          ${j.docId ? `<button onclick="deleteJob('${j.docId}')" class="text-xs text-red-400 font-mono">Remove</button>` : ''}
+        </div>
+      `).join('');
+    }
+    window.deleteJob = async function(docId) {
+      if (db && currentUser) await deleteDoc(pubDoc('vybe_jobs', docId));
+    };
+
+    function renderAdminApplications() {
+      const box = document.getElementById('admin-applications-list');
+      if (allApplications.length === 0) {
+        box.innerHTML = `<p class="text-xs text-cineSilver">No job applications submitted yet.</p>`;
+        return;
+      }
+      box.innerHTML = allApplications.map(a => `
+        <div class="p-4 rounded-2xl bg-surface border border-white/10 text-xs space-y-1">
+          <p class="font-bold text-white text-sm">${a.applicantName} — <span class="text-cineOrange">${a.applicantPosition}</span></p>
+          <p class="text-cineSilver">Phone: ${a.applicantPhone} | Email: ${a.applicantEmail} | Exp: ${a.applicantExp}</p>
+          ${a.applicantPortfolio ? `<p class="text-cineOrange">Portfolio: ${a.applicantPortfolio}</p>` : ''}
+        </div>
+      `).join('');
+    }
+
+    /* Admin Brand Assets & Contact Messages */
+    document.getElementById('save-logo-btn').addEventListener('click', async () => {
+      const file = document.getElementById('upload-logo-file').files?.[0];
+      if (!file) return;
+      const dataUrl = await readFileAsDataUrl(file);
+      studioSettings.logoDataUrl = dataUrl;
+      applyBrandAssets();
+      if (db && currentUser) {
+        await setDoc(pubDoc('vybe_settings', 'main'), { logoDataUrl: dataUrl }, { merge: true });
+      }
+      playSuccessChime();
+    });
+
+    document.getElementById('save-portrait-btn').addEventListener('click', async () => {
+      const file = document.getElementById('upload-portrait-file').files?.[0];
+      if (!file) return;
+      const dataUrl = await readFileAsDataUrl(file);
+      studioSettings.portraitDataUrl = dataUrl;
+      applyBrandAssets();
+      if (db && currentUser) {
+        await setDoc(pubDoc('vybe_settings', 'main'), { portraitDataUrl: dataUrl }, { merge: true });
+      }
+      playSuccessChime();
+    });
+
+    function renderAdminMessages() {
+      const box = document.getElementById('admin-messages-list');
+      if (allMessages.length === 0) {
+        box.innerHTML = `<p class="text-xs text-cineSilver">No contact messages received yet.</p>`;
+        return;
+      }
+      box.innerHTML = allMessages.map(m => `
+        <div class="p-4 rounded-2xl bg-surface border border-white/10 text-xs space-y-1">
+          <p class="font-bold text-white">${m.contactName} (${m.contactPhone}) — <span class="text-cineOrange">${m.contactSubject || 'Inquiry'}</span></p>
+          <p class="text-cineSilver">${m.contactMessage}</p>
+        </div>
+      `).join('');
+    }
+
+    /* -------------------- 11. MOBILE DRAWER & SCROLL ANIMATIONS -------------------- */
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    mobileToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
+
+    window.openPrivacyModal = () => {
+      const pm = document.getElementById('privacy-modal');
+      pm.classList.remove('hidden');
+      pm.classList.add('flex');
+    };
+    window.closePrivacyModal = () => {
+      const pm = document.getElementById('privacy-modal');
+      pm.classList.add('hidden');
+      pm.classList.remove('flex');
+    };
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal-up').forEach(el => revealObserver.observe(el));
+
+    /* Boot Application */
+    applyLanguage(currentLang);
+    initFirebase();
+  </script>
+</body>
+</html>
